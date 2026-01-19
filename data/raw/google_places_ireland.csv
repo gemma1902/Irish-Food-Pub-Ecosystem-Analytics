@@ -1,161 +1,601 @@
 name,address,lat,lon,rating,user_ratings_total,price_level,types,source
-The Old Storehouse Bar and Restaurant,"3 Crown Alley, Temple Bar, Dublin, D02 CX67, Ireland",53.345176,-6.262646,4.5,8739,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Celt,"81 Talbot St, North City, Dublin, D01 YK51, Ireland",53.35056290000001,-6.255004599999999,4.6,8001,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Temple Bar Pub,"47-48 Temple Bar, Dublin 2, D02 N725, Ireland",53.34547420000001,-6.2641937,4.6,40518,3.0,"bar,clothing_store,restaurant,food,store,point_of_interest,establishment",google
-The Bank on College Green,"20-22 College Green, Dublin 2, D02 C868, Ireland",53.34410829999999,-6.261492,4.5,6529,2.0,"tourist_attraction,bar,restaurant,food,point_of_interest,establishment",google
-O'Neills Pub & Kitchen,"2 Suffolk St, Dublin 2, D02 KX03, Ireland",53.34390519999999,-6.2607613,4.2,8639,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Bleeding Horse,"24-25 Camden Street Upper, Saint Kevin's, Dublin 2, D02 NP22, Ireland",53.3335429,-6.2649066,4.3,4360,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Hairy Lemon,"41- 42 Stephen Street Lower, Dublin 2, D02 NV08, Ireland",53.341233,-6.263751099999999,4.4,7783,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Brazen Head,"20 Bridge St. Lower, Usher's Quay, Dublin, D08 WC64, Ireland",53.3449326,-6.2763323,4.5,20274,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Quays Dublin - Temple Bar,"10-12 Temple Bar, Dublin 2, D02 EW63, Ireland",53.3456515,-6.2631165,4.5,7195,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Old Mill Restaurant,"14, Temple Bar, Dublin, D02 V970, Ireland",53.3456589,-6.2629517,4.5,6094,2.0,"restaurant,food,point_of_interest,establishment",google
-Brannigans,"9 Cathedral St, North City, Dublin, D01 FH29, Ireland",53.3504172,-6.2597671,4.6,2604,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Long Hall,"51 South Great George's Street, Dublin 2, D02 DV74, Ireland",53.34183489999999,-6.265206399999999,4.6,4171,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Darkey Kelly's,"19 Fishamble St, Christchurch Pl, Temple Bar, Dublin 8, D08 PD8W, Ireland",53.3439551,-6.2699449,4.7,5525,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Old Spot,"14 Bath Ave, Dublin 4, D04 Y726, Ireland",53.3373553,-6.2331354,4.5,1756,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Palace Bar,"21 Fleet St, Temple Bar, Dublin 2, D02 H950, Ireland",53.3458882,-6.259606799999999,4.6,4323,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Stags Head,"1 Dame Ct, Dublin, D02 TW84, Ireland",53.343846,-6.2636608,4.5,6789,2.0,"bar,point_of_interest,establishment",google
-Merchant's Arch,"48-49 Wellington Quay, Temple Bar, Dublin, D02 EY65, Ireland",53.34594800000001,-6.2628274,4.4,5311,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Oval Bar,"78 Middle Abbey St, North City, Dublin 1, D01 RW24, Ireland",53.3484586,-6.2603402,4.4,2634,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Old Stand,"37 Exchequer St, Dublin 2, D02 F251, Ireland",53.3431396,-6.2621012,4.4,1990,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Murray’s Bar,"33-34 O'Connell Street Upper, Rotunda, Dublin 1, D01 E0W2, Ireland",53.35246,-6.260899999999999,4.5,6924,2.0,"night_club,bar,restaurant,food,point_of_interest,establishment",google
-The Oliver Plunkett,"116 Oliver Plunkett St, Centre, Cork, T12 P957, Ireland",51.898263,-8.4696462,4.4,6469,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Gallagher's Cork,"32 MacCurtain Street, Victorian Quarter, Cork, T23 Y07X, Ireland",51.9015602,-8.4699928,4.5,2337,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Market Lane,"5-6 Oliver Plunkett St, Centre, Cork, T12 T959, Ireland",51.898388,-8.468105999999999,4.7,4178,2.0,"restaurant,food,point_of_interest,establishment",google
-The Raven Bar,"100 S Main St, Centre, Cork, T12 VY4X, Ireland",51.89824890000001,-8.4773899,4.6,1002,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Dwyers of Cork,"27-28 Washington St, Centre, Cork, T12 WC93, Ireland",51.89740680000001,-8.4784034,4.5,1715,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Clancy's Cork,"15-16 Princes St, Centre, Cork, T12 V6FH, Ireland",51.8971065,-8.4730239,4.2,1317,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Old Oak,"113 Oliver Plunkett St, Centre, Cork, T12 PY8A, Ireland",51.8981283,-8.470022199999999,4.0,2515,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Mutton Lane Inn,"3 St Patrick's St, Mutton Ln, Centre, Cork, T12 RV07, Ireland",51.8980393,-8.4739272,4.7,1994,2.0,"bar,point_of_interest,establishment",google
-The Long Valley Bar,"Winthrop Arcade, 10 Winthrop St, Centre, Cork, T12 NW64, Ireland",51.8982022,-8.470517800000001,4.5,1505,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Sophie's Rooftop Cork,"Level 6, The Dean Cork, Horgan's Quay, Railway St, Northern Quarter, Cork, Ireland",51.901611,-8.4600417,4.3,1022,2.0,"restaurant,food,point_of_interest,establishment",google
-Sin é,"8 Coburg St, Victorian Quarter, Cork, T23 KF5N, Ireland",51.9017208,-8.471069,4.7,2742,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Woodford,"20-21 Paul St, Centre, Cork, T12 EK53, Ireland",51.89895689999999,-8.475539999999999,4.5,1579,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Franciscan Well Brewery & Brewpub,"14 N Mall, Sunday's Well, Cork, T23 P264, Ireland",51.90108189999999,-8.4821027,4.6,3420,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Thomond Bar,"2 Marlboro St, Centre, Cork, Ireland",51.8978996,-8.4727351,4.3,1778,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Elbow Lane Brew and Smoke House,"4 Oliver Plunkett St, Centre, Cork, T12 YH24, Ireland",51.89837790000001,-8.4679186,4.8,1332,3.0,"restaurant,food,point_of_interest,establishment",google
-O'Sullivans Bar & Restaurant,"Church St, Douglas, Cork, Ireland",51.876056,-8.439639,4.5,1765,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The River Club,"Western Rd, The Lough, Cork, T12 X2AH, Ireland",51.8958811,-8.4845993,4.6,555,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The SpitJack,"34 Washington St, Centre, Cork, T12 RY96, Ireland",51.8977514,-8.477818899999999,4.6,3077,2.0,"restaurant,food,point_of_interest,establishment",google
-The Shelbourne Bar,"17 MacCurtain Street, Victorian Quarter, Cork, T23 DE79, Ireland",51.9014191,-8.4685969,4.6,1578,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Beer Garden,"10-12 Evergreen Rd, Turners Cross, Cork, T12 KD00, Ireland",51.8875514,-8.4669282,4.6,907,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Front Door Pub,"8 Cross Street Upper, Galway, H91 YY06, Ireland",53.271641,-9.0540471,4.5,3629,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Kings Head,"15 High St, Galway, H91 AY6P, Ireland",53.2721111,-9.0531658,4.4,5145,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-O'Connell's Bar,"8 Eyre Square, Galway, H91 FT22, Ireland",53.2746303,-9.048328999999999,4.7,2703,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Dáil Bar,"42-44 Middle St, Galway, H91 R8W3, Ireland",53.2714442,-9.0534569,4.5,2582,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Cellar,"12 Eglinton St, Galway, H91 D278, Ireland",53.2743628,-9.0516419,4.4,1787,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-An Púcán,"11 Forster St, Galway, H91 P65D, Ireland",53.2745129,-9.0474341,4.4,4106,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Quays Bar and Restaurant,"Quay Ln, Galway, Ireland",53.27113569999999,-9.0539565,4.5,4186,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Brasserie On The Corner,"25 Eglinton St, Galway, H91 VY1F, Ireland",53.274592,-9.0528095,4.6,2162,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-O'Connor's Famous Pub,"Salthill House, Upper Salthill Rd, Galway, H91 W4C6, Ireland",53.2610959,-9.0746115,4.7,2470,2.0,"bar,point_of_interest,establishment",google
-The Crane Bar,"2 Sea Rd, Galway, H91 YP97, Ireland",53.2698996,-9.060482799999999,4.7,1763,1.0,"bar,point_of_interest,establishment",google
-Tigh Neachtain,"17 Cross Street Upper, Galway, H91 F9F7, Ireland",53.2714013,-9.054026,4.6,2264,2.0,"bar,point_of_interest,establishment",google
-Barr An Chaladh,"Daly's Place, 3 Woodquay, Galway, Ireland",53.2752809,-9.0527441,4.6,793,1.0,"bar,restaurant,food,point_of_interest,establishment",google
-Busker Brownes,"5 Cross Street Upper, Galway, H91 FX30, Ireland",53.2716667,-9.0544444,4.4,1778,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Taaffes Bar,"19 Shop St, Galway, Ireland",53.27234869999999,-9.0531715,4.6,2421,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-John Keogh's Gastropub,"22-24 Dominick St Upper, Galway, H91 WNH0, Ireland",53.27006670000001,-9.0586114,4.5,1522,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-M.Fitzgerald's Bar,"14 Quay St, Galway, H91 P628, Ireland",53.2710827,-9.054338999999999,4.5,2208,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Murty Rabbitt's,"23 Forster St, Galway, H91 W1WK, Ireland",53.27482699999999,-9.046989,4.5,1122,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Salt House,"Raven Terrace, Galway, Ireland",53.2698397,-9.0569321,4.7,1496,2.0,"bar,point_of_interest,establishment",google
-Seven Bridgestreet,"5-7 Bridge St, Galway, H91 A588, Ireland",53.2718037,-9.055076399999999,4.4,1971,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Monroe's Tavern,"14 Dominick St Upper, Galway, H91 WD2H, Ireland",53.2699902,-9.0577598,4.5,3318,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Locke Bar,"3 George's Quay, Englishtown, Limerick, V94 K8KX, Ireland",52.6672339,-8.6231666,4.6,5425,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Horse and Hound Bar,"1 Mulgrave St, Irishtown, Limerick, Ireland",52.6605404,-8.6195018,4.6,1129,1.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Glen Tavern,"1-2 Lower Glentworth St, Prior's-Land, Limerick, V94 WF63, Ireland",52.6612148,-8.6306447,4.5,1362,1.0,"bar,point_of_interest,establishment",google
-The Curragower Bar and Kitchen,"Clancy's Strand, Deanery Land, Limerick, Ireland",52.6685635,-8.6278127,4.6,1617,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The White House,"52 O'Connell St, Prior's-Land, Limerick, V94 NYH9, Ireland",52.6609993,-8.6294677,4.4,813,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Old Quarter Pub,"3 Little Ellen St, Prior's-Land, Limerick, V94 A3N3, Ireland",52.66428399999999,-8.624547,4.4,1545,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-House Limerick,"Howley's Quay, Prior's-Land, Limerick, Ireland",52.663018,-8.630889,4.4,1832,2.0,"bar,night_club,restaurant,food,point_of_interest,establishment",google
-Dolan's Pub and Restaurant,"3-4 Dock Rd, Courtbrack, Limerick, V94 VH4X, Ireland",52.6588183,-8.6382315,4.7,2628,2.0,"restaurant,bar,food,point_of_interest,establishment",google
-Katie Dalys,"12 Castle St, Castle Parade, King's Island, Limerick, V94 F7V7, Ireland",52.6700649,-8.6246221,4.5,787,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Off The Bone Gastropub,"Raheen, Limerick, V94 E77X, Ireland",52.6281738,-8.663445399999999,4.1,1289,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-South's Pub,"4 Quinlan St, Prior's-Land, Limerick, V94 A430, Ireland",52.6582641,-8.6325188,4.6,708,2.0,"bar,point_of_interest,establishment",google
-The Stables Club,"Students Centre, Plassey Campus Centre, University of Limerick, Plassey, Plassey Park Rd, Sreelane, Limerick, Ireland",52.6727918,-8.570834099999999,4.5,469,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-JJ Bowles (Limerick's Oldest Pub),"8 Thomondgate, Thomond Gate, Limerick, V94 HK74, Ireland",52.6703811,-8.6286097,4.7,725,1.0,"bar,point_of_interest,establishment",google
-Mother Macs,"9 High St, Prior's-Land, Limerick, V94 W8XF, Ireland",52.66275090000001,-8.622285999999999,4.6,976,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Jerry Flannery's Bar,"20 Catherine St, Prior's-Land, Limerick, V94 X751, Ireland",52.66132090000001,-8.627209900000002,4.5,1308,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Unicorn,"St Nessan's Rd, Gouldavoher, Limerick, V94 W7XP, Ireland",52.63796809999999,-8.6538621,4.1,1403,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Bobby Byrne's Gastropub & Foodhall,"1 - 3 O'Connell Ave, Ballinacurra (Bowman), Limerick, V94 CD73, Ireland",52.6566863,-8.6334647,4.4,1360,2.0,"cafe,meal_takeaway,bar,restaurant,store,food,point_of_interest,establishment",google
-Mickey Martin's Pub,"1 Augustinian Ln, Prior's-Land, Limerick, V94 HY28, Ireland",52.662843,-8.626945,4.6,1066,2.0,"bar,point_of_interest,establishment",google
-Russells Select Bar & Gastro Pub,"Racefield Centre, Father Russell Rd, Ballykeeffe, Limerick, V94 F542, Ireland",52.6364326,-8.669131199999999,4.4,1094,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Tom Collins' Bar,"34 Cecil St, Prior's-Land, Limerick, V94 N5P3, Ireland",52.6612762,-8.6277635,4.6,853,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Gingerman,"6 Arundel Ln, Waterford, X91 X327, Ireland",52.260493,-7.1112438,4.5,1333,2.0,"bar,point_of_interest,establishment",google
-The Reg,"2 The Mall, Waterford, X91 W866, Ireland",52.2603237,-7.1054542,4.4,1855,2.0,"restaurant,night_club,bar,food,point_of_interest,establishment",google
-Grattan Bar,"1 &2, Bridge St, Waterford, X91 YD52, Ireland",52.2638983,-7.1192518,4.8,912,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Geoff's Cafe Bar,"9 John St, Waterford, X91 WP98, Ireland",52.2580795,-7.1119571,4.6,2063,2.0,"bar,cafe,restaurant,food,point_of_interest,establishment",google
-Jack Meade's Bar & Beer Garden,"Ballycanvan Little, Cheekpoint, Co. Waterford, X91 NY64, Ireland",52.2359527,-7.0339956,4.5,1906,1.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Three Shippes,"18 William St, Newtown, Waterford, X91 KX20, Ireland",52.2579637,-7.1032448,4.4,563,2.0,"bar,point_of_interest,establishment",google
-The Cove Bar,"Dunmore Rd, Ballynakill, Waterford, Ireland",52.2476995,-7.0846646,4.6,691,2.0,"bar,point_of_interest,establishment",google
-Bodega,"54 John St, Waterford, X91 XW2R, Ireland",52.25783999999999,-7.111617,4.6,773,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Riverside Cottage,"Knockboy Cross, Dunmore Rd, Waterford, Ireland",52.23638889999999,-7.059444399999999,4.3,854,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-UNioN Wine Bar & Kitchen,"11 The Mall, Waterford, X91 EF2D, Ireland",52.2599627,-7.106084399999999,4.8,154,,"restaurant,food,point_of_interest,establishment",google
-The Holy Cross,"Holycross, Butlerstown North, Co. Waterford, Ireland",52.2383578,-7.178741199999998,4.4,1053,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Craftsman,"THE CRAFTSMAN, Tyrone Rd, Lismore Park, Lisduggan Big, Waterford, X91 HW26, Ireland",52.2499245,-7.1391668,4.4,372,2.0,"bar,point_of_interest,establishment",google
-Tully's Bar Waterford,"37 O'Connell St, Trinity Without, Waterford, X91 AY62, Ireland",52.2622053,-7.1147241,4.6,771,2.0,"bar,point_of_interest,establishment",google
-Ruby Lounge + kitchen & Monaco Tom's Bar,"Ardkeen roundabout, Dunmore Rd, Farranshoneen, Waterford, Ireland",52.24728589999999,-7.084815499999999,4.4,1205,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Phil Grimes,"60 Johnstown, Waterford, X91 AF10, Ireland",52.2552604,-7.1101655,4.7,334,2.0,"bar,point_of_interest,establishment",google
-Momo Restaurant,"47 Patrick St, Waterford, X91 DX49, Ireland",52.2600202,-7.112477999999999,4.8,1352,2.0,"restaurant,food,point_of_interest,establishment",google
-O'Sullivan's Vintage Social,"3-4 The Mall, Waterford, X91 W5TX, Ireland",52.2602415,-7.1055921,4.3,58,,"restaurant,bar,food,point_of_interest,establishment",google
-Everett's Restaurant,"22 High St, Waterford, X91 Y983, Ireland",52.2604675,-7.108241199999999,4.8,372,,"restaurant,food,point_of_interest,establishment",google
-McLeary's Restaurant,"122 Parade Quay, Waterford, X91 NN59, Ireland",52.2608489,-7.1066607,4.7,889,2.0,"restaurant,food,point_of_interest,establishment",google
-Katty Barry’s Bar Waterford,"2 Mall Lane, Waterford, X91 EA38, Ireland",52.2596871,-7.1057973,4.5,422,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Matt The Millers Bar & Restaurant,"1 John Street Lower, Gardens, Kilkenny, R95 PY7D, Ireland",52.6521945,-7.2498472,4.5,3411,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Kyteler's Inn,"St Kieran's St, Gardens, Kilkenny, Ireland",52.6531445,-7.253276700000001,4.5,4023,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Left Bank,"1 The Parade, Gardens, Kilkenny, Ireland",52.6505209,-7.2515999,4.5,3084,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Paris Texas Bar and Restaurant,"92 High St, Gardens, Kilkenny, R95 V6TE, Ireland",52.651225,-7.252578499999999,4.3,3209,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Field Bar & Restaurant,"2 High St, Gardens, Kilkenny, R95 W429, Ireland",52.6505702,-7.2520763,4.3,936,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Billy Byrnes Gastro Bar & Venue,"39 John Street Upper, Gardens, Kilkenny, R95 K091, Ireland",52.6547385,-7.2470052,4.4,1059,,"cafe,bar,park,restaurant,food,lodging,point_of_interest,establishment",google
-Langton's Bar and Restaurant,"68 John Street Lower, Gardens, Kilkenny, R95 XN44, Ireland",52.6532273,-7.248271600000001,4.4,494,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Orchard House,"New Orchard Rd, Golf Links Rd, Newtown, Kilkenny, R95 XRC4, Ireland",52.668077,-7.235870999999999,4.4,577,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Cleere's Bar & Theatre,"28 Parliament St, Gardens, Kilkenny, R95 YR61, Ireland",52.6550654,-7.255132799999999,4.6,662,1.0,"bar,restaurant,food,point_of_interest,establishment",google
-Lanigan's Bar,"29 Rose Inn St, Gardens, Kilkenny, Ireland",52.6516319,-7.2514616,4.1,1411,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Tynan's Bridge House Bar,"2 John's Bridge, Gardens, Kilkenny, R95 WY88, Ireland",52.651941,-7.250857999999999,4.7,831,2.0,"bar,point_of_interest,establishment",google
-Butcher Restaurant,"The Butterslip, St Kieran's St, Gardens, Kilkenny, R95 T3VX, Ireland",52.65230829999999,-7.2524481,4.7,1051,3.0,"restaurant,food,point_of_interest,establishment",google
-The Pumphouse,"26 Parliament St, Gardens, Kilkenny, R95 VW31, Ireland",52.65492339999999,-7.255150500000001,4.6,512,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Hibernian Bar,"2 Ormonde St, Gardens, Kilkenny, Ireland",52.6502472,-7.2521659,4.4,384,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Lenehans Public House,"10 Castlecomer Rd, Pennefatherslot, Kilkenny, Ireland",52.6570343,-7.246146699999999,4.8,425,2.0,"bar,point_of_interest,establishment",google
-Hole in the Wall,"Hole in the Wall, 17 High St, Gardens, Kilkenny, R95 TY30, Ireland",52.65138289999999,-7.253311599999999,4.8,131,,"bar,point_of_interest,establishment",google
-An Poc Fada,"20 Rose Inn St, Gardens, Kilkenny, R95 T977, Ireland",52.6510168,-7.251742399999999,4.3,367,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Front Room,"The Lane, 82 John Street Lower, Gardens, Kilkenny, R95 PW98, Ireland",52.652456,-7.249120899999999,4.7,261,2.0,"bar,point_of_interest,establishment",google
-Breathnach's Steak & Ale House,"23-24 John Street Upper, Gardens, Kilkenny, R95 AXC9, Ireland",52.6539586,-7.247922200000001,4.3,200,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Petronella,"Butter Slip lane, Co. Kilkenny, Ireland",52.6521944,-7.2528806,4.7,1093,2.0,"restaurant,food,point_of_interest,establishment",google
-Thomas Connolly Bar,"1 Markievicz Rd, Rathquarter, Sligo, F91 HC04, Ireland",54.2727933,-8.4738793,4.7,1167,1.0,"restaurant,bar,point_of_interest,food,establishment",google
-Swagman Bar,"4 Wine St, Knappagh Beg, Sligo, Ireland",54.2722061,-8.4768458,4.5,1545,2.0,"restaurant,bar,point_of_interest,food,establishment",google
-The Harp Tavern,"Lower Quay St, Rathedmond, Sligo, F91 AV97, Ireland",54.2736496,-8.476892099999999,4.5,504,2.0,"restaurant,bar,point_of_interest,food,establishment",google
-Gracie's Bar Sligo,"24 Grattan St, Knappagh Beg, Sligo, F91 E544, Ireland",54.2704803,-8.4746265,4.5,432,2.0,"restaurant,bar,point_of_interest,food,establishment",google
-Hargadon Bros,"The Canopy, 7 O'Connell St, Knappagh Beg, Sligo, F91 XPN2, Ireland",54.2706227,-8.4752011,4.5,1191,2.0,"restaurant,bar,point_of_interest,food,establishment",google
-Coach Lane Restaurant @ Donaghy's Bar,"2 Lord Edward St, Knappagh Beg, Sligo, Ireland",54.2717255,-8.4805683,4.6,820,2.0,"restaurant,point_of_interest,food,establishment",google
-Shoot the Crows,"Abbeyquarter South, Sligo, F91 RY99, Ireland",54.2705146,-8.4733538,4.7,475,1.0,"bar,point_of_interest,establishment",google
-Molly Fulton's Bar,"Carrickhenry, Co. Sligo, F91 ET8Y, Ireland",54.2351041,-8.483170699999999,4.6,1259,2.0,"restaurant,point_of_interest,food,establishment",google
-The Blue Lagoon,"Doorly Park, Abbeyquarter North, Sligo, Ireland",54.2708956,-8.4617694,4.6,161,1.0,"bar,point_of_interest,establishment",google
-The Railway Bar & Lincoln's Sligo,"18-19, 18 Lord Edward St, Knappagh Beg, Sligo, F91 X4VH, Ireland",54.27137,-8.4819823,4.5,357,2.0,"tourist_attraction,meal_takeaway,restaurant,bar,point_of_interest,food,establishment",google
-The Belfry Bar,"Thomas St, Abbeyquarter North, Sligo, Ireland",54.2710593,-8.4712711,4.3,585,2.0,"restaurant,bar,point_of_interest,food,establishment",google
-The Venue Bar and Restaurant,"Top Rd, Carrowbunnaun, Co. Sligo, F91 DY79, Ireland",54.2668797,-8.596089,4.6,1120,2.0,"restaurant,bar,point_of_interest,food,establishment",google
-Waxies Sligo,"Rockwood Parade, Knappagh Beg, Sligo, F91 XE29, Ireland",54.2713919,-8.4737589,4.1,33,,"restaurant,bar,point_of_interest,food,establishment",google
-The Driftwood,"The Driftwood, Rosses Upper, Rosses Point, Co. Sligo, F91 X5DF, Ireland",54.3051938,-8.558918799999999,4.5,901,,"lodging,restaurant,point_of_interest,food,establishment",google
-Henrys Bar & Restaurant,"Cashelgarran, Co. Sligo, Ireland",54.3601976,-8.5226049,4.4,980,2.0,"restaurant,point_of_interest,food,establishment",google
-Beach Bar,"The Beach bar, Aughris, Templeboy, Co. Sligo, F91 YE98, Ireland",54.268985,-8.7572007,4.6,1003,,"bar,campground,lodging,restaurant,park,point_of_interest,food,establishment",google
-McLynn's Bar,"Old Market St, Abbeyquarter South, Sligo, Ireland",54.2689646,-8.4719115,4.8,237,1.0,"bar,point_of_interest,establishment",google
-Hooked,"Rockwood Parade, Knappagh Beg, Sligo, Ireland",54.2714058,-8.4743589,4.3,1904,2.0,"restaurant,point_of_interest,food,establishment",google
-Lillie's Cocktail Bar Sligo,"Lillies Cocktail Bar, Bridge St, Rathquarter, Sligo, F91 KTC5, Ireland",54.27256,-8.4716785,4.7,445,2.0,"restaurant,bar,point_of_interest,food,establishment",google
-Maeves Bar,"Queen Maeve's Square, Rathquarter, Sligo, F91 TPP8, Ireland",54.2718691,-8.4733551,4.2,455,2.0,"bar,point_of_interest,establishment",google
-Gertie Brownes Bar & Bistro,"9 Custume Pl, Athlone, Co. Westmeath, N37 E142, Ireland",53.4236128,-7.940221,4.6,998,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Sean's Bar,"13 Main St, Athlone And Bigmeadow, Athlone, Co. Westmeath, N37 DW76, Ireland",53.4226572,-7.9423533,4.7,6584,2.0,"tourist_attraction,bar,restaurant,food,point_of_interest,establishment",google
-The Dark Horse Bar & Kitchen,"18 Sean Costello St, Loughanaskin, Athlone, Co. Westmeath, N37 D624, Ireland",53.4224611,-7.934336699999998,4.5,911,1.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Shack Pub,"Access Rd, Loughandonning, Athlone, Co. Westmeath, Ireland",53.4201279,-7.9237785,4.7,947,2.0,"bar,point_of_interest,establishment",google
-"The Bailey Bar & Lounge, Athlone","2 Pearse St, Athlone And Bigmeadow, Athlone, Co. Westmeath, N37 K2E0, Ireland",53.4231218,-7.9444149,4.4,781,,"bar,lodging,point_of_interest,establishment",google
-Peddler Mac's Bar & Beer Garden,"Church St, Athlone, Co. Westmeath, N37 P9X9, Ireland",53.423983,-7.9400369,4.4,375,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Dead Centre Brewing,"Bridge St, Athlone, Co. Westmeath, N37 N1F2, Ireland",53.4236669,-7.940619099999998,4.6,896,2.0,"bar,restaurant,food,point_of_interest,establishment",google
-Grogan's,"Glasson, Pearsonsbrook, Athlone, Co. Westmeath, Ireland",53.4707818,-7.8637826,4.6,1112,2.0,"restaurant,bar,food,point_of_interest,establishment",google
-Thyme Restaurant,"Custume Pl, Athlone, Co. Westmeath, Ireland",53.4235692,-7.940383400000001,4.8,709,2.0,"restaurant,food,point_of_interest,establishment",google
-The Lough Ree Inn,"Coosan, Coosan Point, Co. Westmeath, N37 EA49, Ireland",53.46531909999999,-7.928804200000001,4.5,434,1.0,"restaurant,bar,store,food,point_of_interest,establishment",google
-The Bounty,"2 Coosan Rd, Cornamagh, Athlone, Co. Westmeath, Ireland",53.4348339,-7.9239482,4.5,514,1.0,"bar,restaurant,food,point_of_interest,establishment",google
-The Villager Bar & Restaurant,"Glassan, Athlone, Co. Westmeath, Ireland",53.4709466,-7.8641228,4.6,649,2.0,"restaurant,bar,food,point_of_interest,establishment",google
-Biddy O'Dowd's,"5 Mardyke St, Loughanaskin, Athlone, Co. Westmeath, N37 W244, Ireland",53.4232011,-7.9369494,4.7,144,,"bar,restaurant,food,point_of_interest,establishment",google
-The Snug Bar,"Fry Place, The Snug Bar, 2, Athlone, Co. Westmeath, N 37 C6T2, Ireland",53.4224116,-7.942565699999999,4.5,350,2.0,"bar,point_of_interest,establishment",google
-The Left Bank Bistro,"3 High St, Athlone And Bigmeadow, Athlone, Co. Westmeath, N37 AX05, Ireland",53.4223846,-7.942519900000001,4.6,585,2.0,"restaurant,food,point_of_interest,establishment",google
-The Fatted Calf,"Unit 1, Athlone Town Centre Loughaniskin, Athlone, Co. Westmeath, N37 P383, Ireland",53.4236425,-7.937335399999999,4.7,490,2.0,"restaurant,food,point_of_interest,establishment",google
-Rustic Roots Restaurant,"Custume Pl, Athlone, Co. Westmeath, N37 FX02, Ireland",53.4239384,-7.9398528,4.6,346,,"restaurant,food,point_of_interest,establishment",google
-The Castle Inn,"1 Main St, Athlone And Bigmeadow, Athlone, Co. Westmeath, N37 X9E8, Ireland",53.4227193,-7.9426251,4.5,319,2.0,"bar,point_of_interest,establishment",google
-The Three Jolly Pigeons,"Lissoy, Athlone, Co. Westmeath, Ireland",53.5136279,-7.8232622,4.7,116,1.0,"bar,restaurant,food,point_of_interest,establishment",google
-Bacchus Restaurant,"Custume Pier Appartments, Custume Pl, Athlone, Co. Westmeath, Ireland",53.4237683,-7.940903700000001,4.6,777,2.0,"restaurant,food,point_of_interest,establishment",google
+The Temple Bar Pub,"47-48 Temple Bar, Dublin 2, D02 N725, Ireland",53.34547420000001,-6.2641937,4.6,40518.0,3.0,"bar,clothing_store,store,restaurant,food,point_of_interest,establishment",google
+The Old Storehouse Bar and Restaurant,"3 Crown Alley, Temple Bar, Dublin, D02 CX67, Ireland",53.345176,-6.262646,4.5,8739.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Murray’s Bar,"33-34 O'Connell Street Upper, Rotunda, Dublin 1, D01 E0W2, Ireland",53.35246,-6.260899999999999,4.5,6925.0,2.0,"night_club,bar,restaurant,food,point_of_interest,establishment",google
+The Brazen Head,"20 Bridge St. Lower, Usher's Quay, Dublin, D08 WC64, Ireland",53.3449326,-6.2763323,4.5,20274.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Merchant's Arch,"48-49 Wellington Quay, Temple Bar, Dublin, D02 EY65, Ireland",53.34594800000001,-6.2628274,4.4,5311.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Cobblestone,"77 King St N, Smithfield, Dublin, D07 TP22, Ireland",53.34980119999999,-6.2778364,4.7,5410.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Dame Tavern,"18 Dame Ct, Dublin 2, D02 W683, Ireland",53.3438308,-6.2638646,4.6,1143.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Darkey Kelly's,"19 Fishamble St, Christchurch Pl, Temple Bar, Dublin 8, D08 PD8W, Ireland",53.3439551,-6.2699449,4.7,5525.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Bailey - Cafe and Bar,"1-4, 1-4 Duke St, Dublin 2, D02 ET99, Ireland",53.3420172,-6.2595158,4.3,2316.0,2.0,"bar,food,point_of_interest,establishment",google
+Bleecker Street Bar,"68 Dorset Street Upper, Rotunda, Dublin 1, D01 KT22, Ireland",53.3571801,-6.2639138,4.6,876.0,2.0,"bar,point_of_interest,establishment",google
+Café en Seine,"40 Dawson St, Dublin, Ireland",53.340658,-6.258619899999999,4.4,7508.0,3.0,"cafe,night_club,bar,restaurant,food,point_of_interest,establishment",google
+The Palace Bar,"21 Fleet St, Temple Bar, Dublin 2, D02 H950, Ireland",53.3458882,-6.259606799999999,4.6,4323.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Parnell Heritage Pub & Grill,"72-74 Parnell St, North City, Dublin 1, D01 ND00, Ireland",53.3522063,-6.261976199999999,4.3,3119.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Mulligan's,"8 Poolbeg St, Dublin 2, DO2TK71, Ireland",53.346891,-6.255426099999999,4.6,3868.0,2.0,"bar,point_of_interest,establishment",google
+Sheehans Pub,"17 Chatham St, Dublin 2, D02 X923, Ireland",53.3409846,-6.2617636,4.6,1992.0,2.0,"bar,point_of_interest,establishment",google
+Old Mill Restaurant,"14, Temple Bar, Dublin, D02 V970, Ireland",53.3456589,-6.2629517,4.5,6094.0,2.0,"restaurant,food,point_of_interest,establishment",google
+The Blue Light,"Barnacullia, Sandyford, Dublin 18, D18 PF72, Ireland",53.2546195,-6.2314683,4.7,2683.0,1.0,"bar,point_of_interest,establishment",google
+The Swan Bar,"58 York St, Dublin, D02 RW67, Ireland",53.3396366,-6.265698,4.5,1425.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+Trinity Bar & Venue,"46-49 Dame St, Dublin Southside, Dublin, D02 X466, Ireland",53.344314,-6.263592,4.3,3233.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Stags Head,"1 Dame Ct, Dublin, D02 TW84, Ireland",53.343846,-6.2636608,4.5,6789.0,2.0,"bar,point_of_interest,establishment",google
+Doheny & Nesbitt,"5 Baggot Street Lower, Dublin 2, D02 F866, Ireland",53.33805,-6.252830899999999,4.6,2802.0,2.0,"night_club,bar,restaurant,food,point_of_interest,establishment",google
+O'Donoghues Bar,"15 Merrion Row, Dublin, D02 PF50, Ireland",53.3382393,-6.254207699999999,4.6,6255.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Hole in the Wall,"Blackhorse Ave, Phoenix Park, Castleknock (part of Phoenix Park), Dublin 7, D07 V663, Ireland",53.3658285,-6.322955400000001,4.3,3712.0,2.0,"bar,point_of_interest,establishment",google
+The Merry Ploughboy Gastro Pub,"Edmondstown Rd, Rathfarnham, Dublin 16, D16 HK02, Ireland",53.2641499,-6.296895699999999,4.6,3665.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Brannigans,"9 Cathedral St, North City, Dublin, D01 FH29, Ireland",53.3504172,-6.2597671,4.6,2604.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Oak,"1-3 Parliament St, Temple Bar, Dublin 2, D02 AN28, Ireland",53.3442406,-6.2669003,4.2,1301.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+"Sophie’s Rooftop Restaurant, Terrace & Bar","33 Harcourt St, Saint Kevin's, Dublin 2, Ireland",53.3351812,-6.2635434,4.3,4183.0,3.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Lincoln's Inn,"19 Lincoln Pl, Dublin, Ireland",53.3419745,-6.2524932,4.6,1874.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Bad Bobs Temple Bar,"35-37 Essex St E, Temple Bar, Dublin 2, D02 Y891, Ireland",53.34505799999999,-6.2659062,4.4,8400.0,2.0,"night_club,bar,restaurant,food,point_of_interest,establishment",google
+The Hairy Lemon,"41- 42 Stephen Street Lower, Dublin 2, D02 NV08, Ireland",53.341233,-6.263751099999999,4.4,7783.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Bank on College Green,"20-22 College Green, Dublin 2, D02 C868, Ireland",53.34410829999999,-6.261492,4.5,6529.0,2.0,"tourist_attraction,bar,restaurant,food,point_of_interest,establishment",google
+The Bankers Bar,"Ard Finnan House, Trinity St, Dublin 2, D02 A440, Ireland",53.34399980000001,-6.262488299999999,4.4,2401.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+4 Dame Lane,"4 Dame Ln, Dublin 2, D02 YD79, Ireland",53.3438764,-6.2628669,4.2,1394.0,2.0,"bar,night_club,point_of_interest,establishment",google
+Bowe's Lounge Bar,"31 Fleet St, Dublin 2, D02 DF77, Ireland",53.34585,-6.2578913,4.7,1642.0,2.0,"bar,point_of_interest,establishment",google
+The Duke Dublin,"9 Duke St, Dublin 2, D02 NR76, Ireland",53.34193,-6.2587066,4.4,2976.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Norseman,"28E Essex St E, Temple Bar, Dublin 2, D02 XH60, Ireland",53.34535409999999,-6.2647672,4.3,3417.0,,"bar,restaurant,food,lodging,point_of_interest,establishment",google
+The Church Café Bar,"Jervis St, North City, Dublin 1, D01 YX64, Ireland",53.3486718,-6.266826099999999,4.4,18459.0,2.0,"tourist_attraction,cafe,bar,restaurant,food,point_of_interest,establishment",google
+The Long Hall,"51 South Great George's Street, Dublin 2, D02 DV74, Ireland",53.34183489999999,-6.265206399999999,4.6,4171.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Bath Pub,"26 Bath Ave, Dublin 4, D04 X7P8, Ireland",53.3374598,-6.232218100000001,4.4,2328.0,2.0,"bar,point_of_interest,establishment",google
+Gin Palace Dublin,"42 Middle Abbey St, North City, Dublin, D01 R260, Ireland",53.347825,-6.263376399999999,4.3,2362.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+O'Neills Pub & Kitchen,"2 Suffolk St, Dublin 2, D02 KX03, Ireland",53.34390519999999,-6.2607613,4.2,8639.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Lotts Cafe Bar,"9 Liffey St. Lower, North City, Dublin, D01 E3F9, Ireland",53.3473617,-6.263325,4.3,2152.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Celt,"81 Talbot St, North City, Dublin, D01 YK51, Ireland",53.35056290000001,-6.255004599999999,4.6,8001.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Oval Bar,"78 Middle Abbey St, North City, Dublin 1, D01 RW24, Ireland",53.3484586,-6.2603402,4.4,2634.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Quays Dublin - Temple Bar,"10-12 Temple Bar, Dublin 2, D02 EW63, Ireland",53.3456515,-6.2631165,4.5,7195.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+River Bar,"1 Burgh Quay, Dublin 2, D02 F243, Ireland",53.3468683,-6.258451000000001,4.1,5616.0,2.0,"bar,point_of_interest,establishment",google
+The Dawson Lounge,"25 Dawson St, Dublin 2, D02 XT59, Ireland",53.3397448,-6.258825799999999,4.5,919.0,2.0,"bar,point_of_interest,establishment",google
+The Goat Bar & Grill,"14 Lower Kilmacud Rd, Drummartin, Dublin, D14 PY56, Ireland",53.2926005,-6.2299095,4.3,3475.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Dropping Well,"Classon’s Bridge, Rathmines, Dublin, D06 YK38, Ireland",53.30813060000001,-6.2548553,4.4,3257.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Auld Dubliner,"24 - 25, Temple Bar, Dublin, Ireland",53.3455904,-6.2619628,4.4,3555.0,,"bar,restaurant,food,lodging,point_of_interest,establishment",google
+Porterhouse Temple Bar,"16-18 Parliament St, Temple Bar, Dublin 2, D02 VR94, Ireland",53.3450877,-6.2674185,4.5,10655.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Madigan's,"19 O'Connell Street Upper, North City, Dublin 1, D01 E796, Ireland",53.3514492,-6.2604283,4.3,2566.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Old Spot,"14 Bath Ave, Dublin 4, D04 Y726, Ireland",53.3373553,-6.2331354,4.5,1756.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Peadar Kearney's Pub,"64 Dame St, Temple Bar, Dublin, D02 RT72, Ireland",53.34428090000001,-6.265363,4.4,1469.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Grand Central,"10-11 O'Connell Street Upper, North City, Dublin, D01 XY61, Ireland",53.3483273,-6.2592208,4.2,2329.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Bad Ass Cafe,"9-11 Crown Alley, Temple Bar, Dublin, Ireland",53.3453472,-6.2629,4.3,2976.0,2.0,"cafe,bar,restaurant,food,point_of_interest,establishment",google
+Murray's Sports Bar,"33-34 O'Connell Street Upper, Rotunda, Dublin 1, D01 E0W2, Ireland",53.3524627,-6.2608964,4.2,6475.0,2.0,"bar,point_of_interest,establishment",google
+Bar Rua,"32 Clarendon St, Dublin 2, D02 HX66, Ireland",53.341068,-6.262378,4.3,2254.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Halfway House,"Navan Rd, Ashtown, Dublin, Ireland",53.3724454,-6.331182,4.4,3868.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+McCaffertys at the Barge,"42 Charlemont St, Ranelagh, Dublin 2, D02 R593, Ireland",53.3306023,-6.2606264,4.3,3478.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Gallagher's Cork,"32 MacCurtain Street, Victorian Quarter, Cork, T23 Y07X, Ireland",51.9015602,-8.4699928,4.5,2337.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Oliver Plunkett,"116 Oliver Plunkett St, Centre, Cork, T12 P957, Ireland",51.898263,-8.4696462,4.4,6469.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Mutton Lane Inn,"3 St Patrick's St, Mutton Ln, Centre, Cork, T12 RV07, Ireland",51.8980393,-8.4739272,4.7,1994.0,2.0,"bar,point_of_interest,establishment",google
+Sin é,"8 Coburg St, Victorian Quarter, Cork, T23 KF5N, Ireland",51.9017208,-8.471069,4.7,2742.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Clancy's Cork,"15-16 Princes St, Centre, Cork, T12 V6FH, Ireland",51.8971065,-8.4730239,4.2,1317.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Market Lane,"5-6 Oliver Plunkett St, Centre, Cork, T12 T959, Ireland",51.898388,-8.468105999999999,4.7,4178.0,2.0,"restaurant,food,point_of_interest,establishment",google
+The Corner House,"Coburg Lane, 7 Coburg St, Victorian Quarter, Cork, T23 FW10, Ireland",51.90169119999999,-8.470925,4.7,843.0,1.0,"bar,point_of_interest,establishment",google
+The Raven Bar,"100 S Main St, Centre, Cork, T12 VY4X, Ireland",51.89824890000001,-8.4773899,4.6,1002.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Dwyers of Cork,"27-28 Washington St, Centre, Cork, T12 WC93, Ireland",51.89740680000001,-8.4784034,4.5,1715.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Long Valley Bar,"Winthrop Arcade, 10 Winthrop St, Centre, Cork, T12 NW64, Ireland",51.8982022,-8.470517800000001,4.5,1505.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Shelbourne Bar,"17 MacCurtain Street, Victorian Quarter, Cork, T23 DE79, Ireland",51.9014191,-8.4685969,4.6,1578.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Brick Lane,"1-3 S Main St, Centre, Cork, T12 DP74, Ireland",51.8981041,-8.4771971,4.2,1089.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Oval,"25 S Main St, Centre, Cork, T12 Y15D, Ireland",51.8967466,-8.4766411,4.7,1224.0,2.0,"bar,point_of_interest,establishment",google
+The Thomond Bar,"2 Marlboro St, Centre, Cork, Ireland",51.8978996,-8.4727351,4.3,1778.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Costigan's Pub,"11 Washington Street West, Centre, Cork, T12 N768, Ireland",51.8973484,-8.480183499999999,4.6,1146.0,2.0,"tourist_attraction,bar,restaurant,food,point_of_interest,establishment",google
+Old Oak,"113 Oliver Plunkett St, Centre, Cork, T12 PY8A, Ireland",51.8981283,-8.470022199999999,4.0,2515.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The SpitJack,"34 Washington St, Centre, Cork, T12 RY96, Ireland",51.8977514,-8.477818899999999,4.6,3077.0,2.0,"restaurant,food,point_of_interest,establishment",google
+The Beer Garden,"10-12 Evergreen Rd, Turners Cross, Cork, T12 KD00, Ireland",51.8875514,-8.4669282,4.6,907.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Sophie's Rooftop Cork,"Level 6, The Dean Cork, Horgan's Quay, Railway St, Northern Quarter, Cork, Ireland",51.901611,-8.4600417,4.3,1022.0,2.0,"restaurant,food,point_of_interest,establishment",google
+The Hi-B Bar,"108 Oliver Plunkett St, Centre, Cork, T12 E6CX, Ireland",51.8979934,-8.4707279,4.6,733.0,1.0,"bar,point_of_interest,establishment",google
+Elbow Lane Brew and Smoke House,"4 Oliver Plunkett St, Centre, Cork, T12 YH24, Ireland",51.89837790000001,-8.4679186,4.8,1332.0,3.0,"restaurant,food,point_of_interest,establishment",google
+Franciscan Well Brewery & Brewpub,"14 N Mall, Sunday's Well, Cork, T23 P264, Ireland",51.90108189999999,-8.4821027,4.6,3420.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Woodford,"20-21 Paul St, Centre, Cork, T12 EK53, Ireland",51.89895689999999,-8.475539999999999,4.5,1579.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Hawthorn Bar - Cork's Most Scenic Pub,"The Hawthorn Bar, The Lough, Cork, T12 Y7VP, Ireland",51.8860957,-8.488738099999999,4.2,484.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Rearden's Bar,"26 Washington St, Centre, Cork, T12 WNP8, Ireland",51.8974664,-8.478046299999999,4.2,2411.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Old Town Whiskey Bar at Bodega,"44-45 Cornmarket St, Centre, Cork, T12 W27H, Ireland",51.8995635,-8.476827199999999,4.4,2108.0,2.0,"tourist_attraction,cafe,bar,restaurant,food,point_of_interest,establishment",google
+Coughlans Bar,"7 Douglas St, Ballintemple, Cork, T12 DX39, Ireland",51.8925591,-8.468321399999999,4.7,975.0,,"bar,restaurant,food,point_of_interest,establishment",google
+The Poor Relation,"19 Parnell Pl, Centre, Cork, Ireland",51.8982094,-8.467475,4.3,837.0,2.0,"bar,point_of_interest,establishment",google
+Sober Lane,"5 Sullivan's Quay, Cork, T12 H771, Ireland",51.895513,-8.4729269,4.4,1065.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+South County,"W Douglas St, Douglas, Cork, T12 CKD6, Ireland",51.87617580000001,-8.440028400000001,4.6,1188.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Anglers Bar & Restaurant,"Leemount Terrace, Coolymurraghue, Cork, Ireland",51.8973824,-8.5688952,4.3,2114.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Vicarstown Bar,"52 N Main St, Centre, Cork, T12 KT92, Ireland",51.89881370000001,-8.4774459,4.4,799.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Paddy the Farmers,"15 Old Blackrock Road, Ballintemple, Cork, T12 D271, Ireland",51.8927484,-8.4656462,4.5,964.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Goldbergs,"4 Victoria Rd, Centre, Cork, T12 HA2F, Ireland",51.8980137,-8.460894099999999,4.4,893.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Courtyard on Sober Lane,"S Gate Bridge, Cork, Ireland",51.8952859,-8.4754385,4.3,1386.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Fionnbarra,"73 Douglas St, Ballintemple, Cork, T12 ETF1, Ireland",51.8936509,-8.470969199999999,4.6,1541.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Impala,"7-8 Liberty St, Centre, Cork, T12 T85H, Ireland",51.8982083,-8.4779216,4.7,599.0,2.0,"bar,point_of_interest,establishment",google
+The Abbey Tavern,"54 Gillabbey St, The Lough, Cork, T12 DF70, Ireland",51.89387079999999,-8.482881299999999,4.8,420.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+Seventy Seven,"77 Grand Parade, Centre, Cork, T12 NF70, Ireland",51.89767399999999,-8.475458,4.0,177.0,,"bar,restaurant,food,point_of_interest,establishment",google
+The Alibi Bar + Kitchen,"31 Washington Street West, Centre, Cork, T12 VW67, Ireland",51.8976143,-8.4795392,4.4,236.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The River Club,"Western Rd, The Lough, Cork, T12 X2AH, Ireland",51.8958811,-8.4845993,4.6,555.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Paladar,"6 Bridge St, Victorian Quarter, Cork, T23 DP94, Ireland",51.90123819999999,-8.470041100000001,4.7,390.0,2.0,"bar,point_of_interest,establishment",google
+Top of the Hill Bar and Restaurant.,"Gurranebraher Rd, Cork, Ireland",51.904492,-8.4890907,4.3,172.0,2.0,"bar,liquor_store,store,point_of_interest,establishment",google
+An Bróg Bar + Kitchen,"74 Oliver Plunkett St, Centre, Cork, T12 FP28, Ireland",51.8972839,-8.474262099999999,4.2,1723.0,2.0,"night_club,bar,restaurant,food,point_of_interest,establishment",google
+Cask,"48 MacCurtain Street, Victorian Quarter, Cork, T23 F104, Ireland",51.901599,-8.468230199999999,4.5,1169.0,3.0,"bar,restaurant,food,point_of_interest,establishment",google
+Cork & Fork,"7 Maylor St, Centre, Cork, T12 EC80, Ireland",51.8987884,-8.468415199999999,4.6,887.0,1.0,"bakery,cafe,restaurant,store,food,point_of_interest,establishment",google
+Rising Sons Brewery,"Cornmarket St, Centre, Cork, T12 WK27, Ireland",51.8995678,-8.4764477,4.5,1682.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Barn Gastropub,"The Barn, Lota More, Glanmire, Co. Cork, T45 X684, Ireland",51.9189786,-8.417760699999999,4.4,1742.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Bishopstown Bar & Restaurant,"Bishopstown Rd, Looneys Cross, Cork, Ireland",51.8797444,-8.517142699999999,4.3,905.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Fountain Pub,"66 Oliver Plunkett St, Centre, Cork, Ireland",51.8971474,-8.4742704,4.6,42.0,,"bar,point_of_interest,establishment",google
+Flying Enterprise,"Barrack St, S Gate Bridge, Cork, Ireland",51.8952991,-8.4760417,4.1,576.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+O'Sullivans Bar & Restaurant,"Church St, Douglas, Cork, Ireland",51.876056,-8.439639,4.5,1765.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Muskerry Arms Bar and B&B Blarney,"The Square, Monacnapa, Cork, T23 XE95, Ireland",51.9331337,-8.5677292,4.6,2366.0,,"lodging,bar,restaurant,food,point_of_interest,establishment",google
+The Crane Lane Theatre,"Phoenix St, Centre, Cork, Ireland",51.8977278,-8.4697421,4.4,2848.0,2.0,"bar,point_of_interest,establishment",google
+Arthur Mayne's Pharmacy,"7 Pembroke St, Centre, Cork, T12 VR62, Ireland",51.89757660000001,-8.469878399999999,4.5,1213.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Friary,"62 Shandon St, Sunday's Well, Cork, T23 X499, Ireland",51.901475,-8.4798407,4.6,620.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Le Chateau,"93 St Patrick's St, Centre, Cork, T12 CH98, Ireland",51.8986222,-8.472636099999999,4.2,944.0,2.0,"bar,point_of_interest,establishment",google
+An Bodhrán,"42 Oliver Plunkett St, Centre, Cork, T12 X021, Ireland",51.8975948,-8.472026399999999,4.4,807.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+Dan Lowrey's Tavern,"13 MacCurtain Street, Centre, Cork, T23 VN24, Ireland",51.901381,-8.4681809,4.6,632.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+JJ Walsh's,"64 Oliver Plunkett St, Centre, Cork, T12 K5FH, Ireland",51.8971059,-8.4739682,4.0,387.0,2.0,"bar,point_of_interest,establishment",google
+Blind Piper,"Caherdaniel, Co. Kerry, V93 DD83, Ireland",51.7695348,-10.10076,4.7,1444.0,2.0,"bar,point_of_interest,establishment",google
+J.M. Reidy's,"4 Main St, Killarney, Co. Kerry, V93 CC82, Ireland",52.0589299,-9.509356700000001,4.7,3024.0,2.0,"cafe,bar,restaurant,food,point_of_interest,establishment",google
+The Shanty Bar,"Ballyfinnane, Firies, Co. Kerry, V93 N825, Ireland",52.1963502,-9.6308493,4.7,151.0,1.0,"bar,point_of_interest,establishment",google
+The Shire Bar & Cafe,"Michael Collins Place, Lewis Rd, Killarney, Co. Kerry, V93 CP26, Ireland",52.06014279999999,-9.5064237,4.2,2006.0,2.0,"cafe,bar,store,restaurant,food,point_of_interest,establishment",google
+O'Connors Traditional Pub,"7 High Street, Killarney, Co. Kerry, V93 DV26, Ireland",52.05979139999999,-9.509604099999999,4.6,1179.0,2.0,"cafe,bar,restaurant,food,point_of_interest,establishment",google
+Helens Bar and Bed & Breakfast,"Kilmakilloge, Co. Kerry, Ireland",51.78054059999999,-9.8056734,4.8,724.0,1.0,"bar,point_of_interest,establishment",google
+The Garden Bar & Terrace,"Town Centre, East Ave, Dromhale, Killarney, Co. Kerry, V93 CF30, Ireland",52.0580101,-9.5044901,4.6,52.0,,"restaurant,bar,food,point_of_interest,establishment",google
+The Junction Bar,"Knockglass More, Camp, Co. Kerry, V92 D277, Ireland",52.2264507,-9.8921229,4.6,620.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Laurels Pub & Restaurant,"Main St, Killarney, Co. Kerry, Ireland",52.0593199,-9.5092487,4.5,2442.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Páidí Ó Sé's Pub,"Ventry, Church Cross, Co. Kerry, Ireland",52.1274977,-10.3801201,4.6,1321.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Kerry Way,"The Kerryway, Curraglass, Glenflesk, Co. Kerry, V93 PD63, Ireland",52.0235846,-9.3849191,4.5,646.0,,"restaurant,bar,lodging,food,point_of_interest,establishment",google
+Foxy John's,"Main St, Dingle, Co. Kerry, V92 PD6F, Ireland",52.1420386,-10.2692453,4.7,1185.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+D O'Shea Bar,"North Square, Inchinaleega West, Sneem, Co. Kerry, Ireland",51.83863350000001,-9.901499699999999,4.7,688.0,2.0,"bar,point_of_interest,establishment",google
+South Pole Inn,"Main Street Lower Main St, Ardrinane, Annascaul, Co. Kerry, Ireland",52.1513383,-10.0565919,4.5,1273.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+"Murphys Bar, Restaurant & Townhouse Killarney","18 College St, Killarney, Co. Kerry, V93 EFP1, Ireland",52.05940039999999,-9.5062685,4.5,2443.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Murphy's Bar Brandon,"Lisnakealwee, Brandon, Co. Kerry, V92 T680, Ireland",52.2686003,-10.1600787,4.8,879.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+"Hannigans Bar, Restaurant & Terrace","Kenmare Pl, Killarney, Co. Kerry, V93 PXK3, Ireland",52.0579526,-9.507354699999999,4.6,884.0,2.0,"restaurant,bar,food,point_of_interest,establishment",google
+Danny Mann Pub,"97-99 New St, Killarney, Co. Kerry, V93 V0HR, Ireland",52.0588141,-9.510646,4.3,1760.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+O'Donoghue Public House,"No 76, O'Donoghue Public House, College St, Killarney, Co. Kerry, V93 HP7A, Ireland",52.0586609,-9.5072032,4.6,1053.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Krugers Bar,"Ballynaraha, Tralee, Co. Kerry, V92 P291, Ireland",52.1342618,-10.4536516,4.5,847.0,2.0,"bar,point_of_interest,establishment",google
+Celtic Whiskey Bar & Larder,"93 New St, Killarney, Co. Kerry, V93 KXD4, Ireland",52.05891279999999,-9.5111946,4.7,1036.0,2.0,"bar,restaurant,point_of_interest,food,establishment",google
+The Golden Nugget Bar & Restaurant,"R563, Fossa, Killarney, Co. Kerry, V93 K409, Ireland",52.0702821,-9.5724742,4.3,647.0,1.0,"bar,restaurant,point_of_interest,food,establishment",google
+Foleys Bar & Restaurant,"Inch East, Annascaul, Co. Kerry, Ireland",52.1472105,-9.9671708,4.7,445.0,1.0,"bar,point_of_interest,establishment",google
+The Bridge Bar,"Rath Beg, Rathmore, Co. Kerry, P51 RD37, Ireland",52.0748678,-9.255104,4.5,92.0,1.0,"restaurant,bar,point_of_interest,food,establishment",google
+Gally's Bar & Restaurant,"Castlemaine Rd, Camp, Tralee, Co. Kerry, V92 DF38, Ireland",52.2579886,-9.6895588,4.5,1244.0,2.0,"restaurant,bar,point_of_interest,food,establishment",google
+Jacks' Coastguard Restaurant,"Cromane Lower, Cromane, Co. Kerry, V93 Y42F, Ireland",52.1112785,-9.9025573,4.7,656.0,,"lodging,restaurant,bar,point_of_interest,food,establishment",google
+The Tan Yard,"Kenmare Pl, Demesne, Killarney, Co. Kerry, V93 X3VW, Ireland",52.0576294,-9.5086154,4.5,284.0,,"restaurant,point_of_interest,food,establishment",google
+O'Riadas Bar,"Maglass Cottage, Ballymacelligott, Co. Kerry, Ireland",52.2512841,-9.547946999999999,4.6,630.0,1.0,"restaurant,bar,point_of_interest,food,establishment",google
+Kirby's Brogue Inn,"Rock St, Tralee, Co. Kerry, Ireland",52.2701256,-9.70804,4.6,2301.0,2.0,"restaurant,point_of_interest,food,establishment",google
+The Tankard Bar and Restaurant,"Kilfenora, Fenit, Co. Kerry, V92 XY77, Ireland",52.2772145,-9.8235893,4.6,412.0,2.0,"restaurant,bar,point_of_interest,food,establishment",google
+"Griffin's Bar & Restaurant, Castlemaine, Co. Kerry.","The Village, Castlemaine, Killarney, Co. Kerry, V93 HX53, Ireland",52.16823369999999,-9.7018519,4.7,307.0,,"restaurant,bar,point_of_interest,food,establishment",google
+Paul Geaney's Bar & Restaurant,"Main St, Grove, Dingle, Co. Kerry, V92 W2Y3, Ireland",52.14156639999999,-10.2680402,4.2,1000.0,2.0,"restaurant,bar,point_of_interest,food,establishment",google
+THE DINGLE PUB,"Main St, Grove, Dingle, Co. Kerry, V92 RHP1, Ireland",52.1414481,-10.2678839,4.4,1808.0,2.0,"restaurant,bar,point_of_interest,food,establishment",google
+Beaufort Bar & Restaurant,"Beaufort Bar & Restaurant, Beaufort, Killarney, Co. Kerry, Ireland",52.0698458,-9.6331536,4.6,240.0,2.0,"restaurant,bar,point_of_interest,food,establishment",google
+The Killarney Grand,"17 Main St, Killarney, Co. Kerry, V93 X6FP, Ireland",52.0581579,-9.5090194,4.5,1447.0,2.0,"night_club,restaurant,bar,point_of_interest,food,establishment",google
+Baily's Corner,"30 Lower Castle St, Tralee, Co. Kerry, V92 N9FT, Ireland",52.2692512,-9.7038691,4.7,518.0,2.0,"bar,point_of_interest,establishment",google
+Harrow Killarney,"27 High Street, Killarney, Co. Kerry, V93 K164, Ireland",52.06106459999999,-9.5100403,4.7,183.0,,"restaurant,point_of_interest,food,establishment",google
+The Red Fox Inn,"Unnamed Road, Ballintleave Commons, Co. Kerry, Ireland",52.0735136,-9.882255899999999,4.5,1156.0,2.0,"restaurant,bar,point_of_interest,food,establishment",google
+PF McCarthy's Bar & Restaurant,"14 Main St, Kenmare, Co. Kerry, V93 D7YF, Ireland",51.8796739,-9.582933299999999,4.6,1163.0,2.0,"bar,restaurant,point_of_interest,food,establishment",google
+Hendersons Bar & Shop,"Ballinivarrig, Fieries, Co. Kerry, Ireland",52.1701737,-9.5987473,4.9,60.0,1.0,"bar,point_of_interest,establishment",google
+The Old Killarney Inn,"Old Killarney Village, Groin, Aghadoe, Co. Kerry, V93 NW52, Ireland",52.075824,-9.5291716,4.7,115.0,2.0,"bar,point_of_interest,establishment",google
+Pig's Lane,"College St, Killarney, Co. Kerry, V93 HP7A, Ireland",52.0585793,-9.5071186,4.7,163.0,,"bar,point_of_interest,establishment",google
+"Ashes Pub, Camp","Ballinknockane, Camp, Co. Kerry, Ireland",52.2208461,-9.9091598,4.7,367.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+O'Carroll's Cove Restaurant & Bar,"Ring of Kerry, Brackaharagh, Caherdaniel, Co. Kerry, Ireland",51.7605058,-10.080398,4.5,1135.0,2.0,"restaurant,cafe,bar,food,point_of_interest,establishment",google
+Kate Kearney's Cottage,"Gap of Dunloe, Dunloe Upper, Killarney, Co. Kerry, Ireland",52.040045,-9.631487600000002,4.5,2782.0,2.0,"bar,point_of_interest,establishment",google
+The Olde Bar,"Kilnabrack Lower, Glenbeigh, Co. Kerry, Ireland",52.05612310000001,-9.9401294,4.9,42.0,,"bar,restaurant,food,point_of_interest,establishment",google
+The Kingdom Bar,"The Kingdom House, Main St,, Castleisland, Co. Kerry, Ireland",52.2305791,-9.464487199999999,4.7,40.0,2.0,"bar,point_of_interest,establishment",google
+Parker's Bar,"Ballyconnell, Kilflynn, Co. Kerry, V92 FT85, Ireland",52.35046850000001,-9.6250314,4.8,105.0,1.0,"bar,point_of_interest,establishment",google
+O'Sullivan's Courthouse Pub,"The Mall, Farran, Dingle, Co. Kerry, Ireland",52.1404372,-10.2674243,4.7,410.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Ladies' View Gift Store Cafe Bar & Roof Terrace,"Gift Store Café Bar & Roof Terrace, Ladies' View, Derrycunihy, Killarney, Co. Kerry, V93 X376, Ireland",51.9671671,-9.593034099999999,4.7,4430.0,,"bar,restaurant,store,food,point_of_interest,establishment",google
+Buckley's Bar,"Killarney, Co. Kerry, Ireland",52.0597213,-9.5058778,4.6,94.0,,"bar,point_of_interest,establishment",google
+Seán Ógs Bar + B&B,"41 Bridge St, Tralee, Co. Kerry, Ireland",52.26921480000001,-9.7081252,4.6,739.0,2.0,"bar,point_of_interest,establishment",google
+Top of Coom Ireland's Highest pub,"Top of Coom Ireland's Highest Pub, Coolnolhill, Kilgarvan, Co. Kerry, V93 EW90, Ireland",51.9035599,-9.2918726,4.7,317.0,1.0,"bar,point_of_interest,establishment",google
+Paddy Mac's Pub,"18 The Mall, Tralee, Co. Kerry, V92 DD5X, Ireland",52.2694792,-9.704809299999999,4.6,394.0,1.0,"bar,point_of_interest,establishment",google
+Caragh Restaurant & Lounge Bar,"106 New St, Killarney, Co. Kerry, V93 HR58, Ireland",52.0590578,-9.5097721,4.5,984.0,2.0,"restaurant,food,point_of_interest,establishment",google
+Tigh T.P. Bar,"Baile na nGall, Murreagh, Co. Kerry, V92 EE39, Ireland",52.19055909999999,-10.3757912,4.5,758.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Skelper Quane's,"Main St, Curragraigue, Blennerville, Co. Kerry, Ireland",52.2563924,-9.7355041,4.7,87.0,1.0,"bar,point_of_interest,establishment",google
+Sherwood's,"Farranfore, Co. Kerry, Ireland",52.17344139999999,-9.550915999999999,4.3,358.0,2.0,"restaurant,food,point_of_interest,establishment",google
+Kerry Irish Pub,"331 Decatur St, New Orleans, LA 70130, United States",29.9542307,-90.0652252,4.4,395.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+J TURNERS BAR,"22 CASTLE ST, Tralee, Co. Kerry, Ireland",52.2691318,-9.702955099999999,4.5,260.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Front Door Pub,"8 Cross Street Upper, Galway, H91 YY06, Ireland",53.271641,-9.0540471,4.5,3629.0,2.0,"restaurant,bar,point_of_interest,food,establishment",google
+O'Connell's Bar,"8 Eyre Square, Galway, H91 FT22, Ireland",53.2746303,-9.048328999999999,4.7,2703.0,2.0,"bar,restaurant,point_of_interest,food,establishment",google
+An Púcán,"11 Forster St, Galway, H91 P65D, Ireland",53.2745129,-9.0474341,4.4,4106.0,2.0,"restaurant,bar,point_of_interest,food,establishment",google
+Seven Bridgestreet,"5-7 Bridge St, Galway, H91 A588, Ireland",53.2718037,-9.055076399999999,4.4,1971.0,2.0,"bar,restaurant,point_of_interest,food,establishment",google
+The Kings Head,"15 High St, Galway, H91 AY6P, Ireland",53.2721111,-9.0531658,4.4,5145.0,2.0,"restaurant,bar,point_of_interest,food,establishment",google
+The Dáil Bar,"42-44 Middle St, Galway, H91 R8W3, Ireland",53.2714442,-9.0534569,4.5,2582.0,2.0,"restaurant,bar,point_of_interest,food,establishment",google
+Tig Cóilí,"Mainguard St, Galway, Ireland",53.2723331,-9.0536322,4.7,2515.0,2.0,"bar,point_of_interest,establishment",google
+Hyde Bar Galway,"Forster St, Galway, H91 PY7E, Ireland",53.2750855,-9.0461227,4.5,859.0,2.0,"bar,restaurant,point_of_interest,food,establishment",google
+Brasserie On The Corner,"25 Eglinton St, Galway, H91 VY1F, Ireland",53.274592,-9.0528095,4.6,2162.0,2.0,"restaurant,bar,point_of_interest,food,establishment",google
+The Quays Bar and Restaurant,"Quay Ln, Galway, Ireland",53.27113569999999,-9.0539565,4.5,4186.0,2.0,"bar,restaurant,point_of_interest,food,establishment",google
+O'Connor's Famous Pub,"Salthill House, Upper Salthill Rd, Galway, H91 W4C6, Ireland",53.2610959,-9.0746115,4.7,2470.0,2.0,"bar,point_of_interest,establishment",google
+Hole in the Wall,"17 Eyre St, Galway, H91 E8K8, Ireland",53.27515229999999,-9.051898399999999,4.4,684.0,1.0,"restaurant,bar,point_of_interest,food,establishment",google
+Taaffes Bar,"19 Shop St, Galway, Ireland",53.27234869999999,-9.0531715,4.6,2421.0,2.0,"restaurant,bar,point_of_interest,food,establishment",google
+Busker Brownes,"5 Cross Street Upper, Galway, H91 FX30, Ireland",53.2716667,-9.0544444,4.4,1778.0,2.0,"restaurant,bar,point_of_interest,food,establishment",google
+Murty Rabbitt's,"23 Forster St, Galway, H91 W1WK, Ireland",53.27482699999999,-9.046989,4.5,1122.0,2.0,"bar,restaurant,point_of_interest,food,establishment",google
+M.Fitzgerald's Bar,"14 Quay St, Galway, H91 P628, Ireland",53.2710827,-9.054338999999999,4.5,2208.0,2.0,"bar,restaurant,point_of_interest,food,establishment",google
+Carroll's Bar,"39 Dominick St Lower, Galway, H91 RX83, Ireland",53.2706691,-9.057370299999999,4.6,889.0,1.0,"bar,point_of_interest,establishment",google
+The Cellar,"12 Eglinton St, Galway, H91 D278, Ireland",53.2743628,-9.0516419,4.4,1787.0,2.0,"restaurant,bar,point_of_interest,food,establishment",google
+Taylor's Bar & Beer Garden,"s Westend, 7 Dominick St Upper, Galway, H91 RP48, Ireland",53.2701587,-9.0583473,4.6,757.0,2.0,"bar,restaurant,point_of_interest,food,establishment",google
+Tigh Neachtain,"17 Cross Street Upper, Galway, H91 F9F7, Ireland",53.2714013,-9.054026,4.6,2264.0,2.0,"bar,point_of_interest,establishment",google
+The Crane Bar,"2 Sea Rd, Galway, H91 YP97, Ireland",53.2698996,-9.060482799999999,4.7,1763.0,1.0,"bar,point_of_interest,establishment",google
+Garavan's Bar,"46 William St, Galway, H91 RX54, Ireland",53.2733225,-9.051983,4.6,1746.0,2.0,"bar,point_of_interest,establishment",google
+Barr An Chaladh,"Daly's Place, 3 Woodquay, Galway, Ireland",53.2752809,-9.0527441,4.6,793.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+Monroe's Tavern,"14 Dominick St Upper, Galway, H91 WD2H, Ireland",53.2699902,-9.0577598,4.5,3318.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Skeff Bar,"27 Eyre Square, Galway, Ireland",53.274173,-9.050000899999999,4.4,4558.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Harry's Galway,"77 Bohermore, Galway, H91 E7FN, Ireland",53.2777846,-9.046471,4.5,1087.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Tom Sheridan’s,"Clybaun Rd, Galway, Ireland",53.2677321,-9.105616699999999,4.6,1374.0,2.0,"restaurant,food,point_of_interest,establishment",google
+Blake's Bar,"25 Eglinton St, Galway, H91 VY1F, Ireland",53.274592,-9.0528095,4.6,424.0,2.0,"bar,point_of_interest,establishment",google
+Murphys Bar,"9 High St, Galway, H91 KW97, Ireland",53.271966,-9.05362,4.6,540.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Salt House,"Raven Terrace, Galway, Ireland",53.2698397,-9.0569321,4.7,1496.0,2.0,"bar,point_of_interest,establishment",google
+John Keogh's Gastropub,"22-24 Dominick St Upper, Galway, H91 WNH0, Ireland",53.27006670000001,-9.0586114,4.5,1522.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Darcy's Bar,"2 Forster St, Galway, H91 W862, Ireland",53.2741775,-9.0474481,4.5,561.0,,"bar,restaurant,food,point_of_interest,establishment",google
+The Bunch Of Grapes,"2 High St, Galway, H91 KWH2, Ireland",53.2716201,-9.0538229,4.7,380.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+O'Reillys Bar and Kitchen,"232 Upper Salthill Rd, Galway, H91 PTD9, Ireland",53.2595863,-9.0766372,4.3,1109.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Ard Bia at Nimmos,"Spanish Arch, The Long Walk, Galway, H91 E9XA, Ireland",53.2695883,-9.0537405,4.7,1693.0,2.0,"cafe,restaurant,food,point_of_interest,establishment",google
+Dela Restaurant,"51 Dominick St Lower, Galway, H91 E3F1, Ireland",53.2710503,-9.057126,4.7,1923.0,2.0,"restaurant,food,point_of_interest,establishment",google
+Massimo Bar Galway,"10 William St W, Galway, H91 C2X3, Ireland",53.2699969,-9.0598829,4.4,773.0,2.0,"bar,point_of_interest,establishment",google
+The Oslo Bar,"226 Upper Salthill Rd, Galway, H91 K7WF, Ireland",53.25983249999999,-9.0763895,4.4,1796.0,2.0,"bar,point_of_interest,establishment",google
+Hughes Pub,"14 Woodquay Street, Galway, Ireland",53.2757332,-9.052871099999999,4.7,371.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+Mary Mullens Bar,"12 -14 Prospect Hill, Galway, H91 R6TY, Ireland",53.2755121,-9.0484638,4.4,286.0,,"bar,restaurant,food,point_of_interest,establishment",google
+McSwiggans,"3 Eyre St, Galway, Ireland",53.2750807,-9.0525403,4.4,3068.0,,"restaurant,food,point_of_interest,establishment",google
+Sally Longs Rock Bar,"33 Abbeygate Street Upper, Galway, H91 F2RV, Ireland",53.2740707,-9.0536241,4.5,802.0,,"bar,point_of_interest,establishment",google
+The Blue Note,"4 William St W, Galway, H91 YR89, Ireland",53.27012509999999,-9.0595021,4.4,788.0,2.0,"bar,point_of_interest,establishment",google
+Queen Street Galway,"Victoria Pl, Galway, H91 KVW0, Ireland",53.2732164,-9.048343100000002,4.0,73.0,,"bar,restaurant,food,point_of_interest,establishment",google
+Trappers Inn & Jackson's Restaurant,"Tuam Rd, Galway, H91 T88H, Ireland",53.289037,-9.0236207,4.4,906.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+Finnegans,"2 Market St, Galway, H91 E8N5, Ireland",53.2735472,-9.0528858,4.4,1546.0,1.0,"restaurant,food,point_of_interest,establishment",google
+McGinn's Hop House,"19 Woodquay, Galway, Ireland",53.275904,-9.0529435,4.5,1187.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Róisín Dubh,"8 Dominick St Upper, Galway, H91 N4AP, Ireland",53.2701631,-9.0582386,4.4,2089.0,,"bar,point_of_interest,establishment",google
+Coyotes Late Bar,"34 Shop St, Galway, H91 WY2H, Ireland",53.27281079999999,-9.0528066,3.8,279.0,,"bar,point_of_interest,establishment",google
+The Dew Drop Inn,"Mainguard St, Galway, Ireland",53.2719399,-9.0542417,4.5,690.0,2.0,"bar,point_of_interest,establishment",google
+Tigh Nora Galway,"8 Cross Street, Galway, H91 RX00, Ireland",53.2717223,-9.0541814,4.6,238.0,2.0,"bar,point_of_interest,establishment",google
+Sonny Molloy's,"2 High St, Galway, H91 KWH2, Ireland",53.2716335,-9.053766,4.4,501.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Bierhaus,"2 Henry St, Galway, H91 E271, Ireland",53.2702785,-9.058910299999999,4.7,882.0,2.0,"bar,point_of_interest,establishment",google
+Screene’s on the Square,"9-11 Prospect Hill, Eyre Square, Galway, H91 VK27, Ireland",53.2756003,-9.0489315,4.8,37.0,,"bar,point_of_interest,establishment",google
+Thirteen On The Green,"13 Eyre Square, Galway, H91 N6PF, Ireland",53.2743111,-9.047842,4.2,436.0,,"lodging,bar,restaurant,food,point_of_interest,establishment",google
+Killorans Bar,"256 Upper Salthill Rd, Galway, H91 A3W9, Ireland",53.2589725,-9.0779669,4.5,268.0,,"bar,point_of_interest,establishment",google
+The Ol' 55 Bar,"30 Prospect Hill, Galway, H91 YD86, Ireland",53.27582890000001,-9.0480767,4.6,328.0,,"bar,point_of_interest,establishment",google
+Rúibín Bar & Restaurant,"1 Dock Rd, Galway, H91 D7NE, Ireland",53.27008439999999,-9.0520046,4.8,996.0,,"restaurant,bar,food,point_of_interest,establishment",google
+The Lane Winebar,"3 Kirwan's Ln, Galway, H91 V1H2, Ireland",53.2713828,-9.054364099999999,4.7,104.0,,"bar,restaurant,food,point_of_interest,establishment",google
+Blackrock Cottage,"Blackrock House, Salthill, Galway, Ireland",53.256952,-9.0923638,4.5,596.0,2.0,"restaurant,food,point_of_interest,establishment",google
+McGann's Pub,"Main St, Teergonean, Doolin, Co. Clare, Ireland",53.0183287,-9.372071799999999,4.7,4049.0,2.0,"bar,point_of_interest,establishment",google
+Durty Nelly's,"Bunratty, Co. Clare, Ireland",52.6963632,-8.8117032,4.4,3658.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Good House,"Carrowkeel East, Inagh, Co. Clare, V95 HW68, Ireland",52.8771257,-9.174666199999999,4.6,635.0,2.0,"bar,point_of_interest,establishment",google
+"Power's Pub, Bar, Lounge & Beer Garden","Main St, Clarehill, Clarecastle, Co. Clare, V95 EHY3, Ireland",52.8143881,-8.9646033,4.8,199.0,2.0,"bar,point_of_interest,establishment",google
+McDermott's Pub,"Toomullin, Doolin, Co. Clare, V95 P285, Ireland",53.0189815,-9.3712647,4.7,1582.0,2.0,"bar,point_of_interest,establishment",google
+Kate O’Reillys Pub,"Main St, Clare Commons, Clarecastle, Co. Clare, Ireland",52.8143834,-8.965408499999999,4.8,60.0,,"bar,point_of_interest,establishment",google
+The Corner Stone Bar and Restaurant,"Main St, Dough, Lahinch, Co. Clare, Ireland",52.9320576,-9.3461295,4.5,1083.0,2.0,"restaurant,food,point_of_interest,establishment",google
+The Half Barrel,"Whitegate, Co. Clare, Ireland",52.95187180000001,-8.371878600000002,4.7,387.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+Poet's Corner Bar,"58-60 O'Connell Street, Clonroad Beg, Ennis, Co. Clare, V95 H590, Ireland",52.8423004,-8.9832954,4.6,430.0,2.0,"restaurant,food,point_of_interest,establishment",google
+Gus O'Connor's Pub,"Fisher St, Doonmacfelim, Doolin, Co. Clare, V95 FY67, Ireland",53.0124359,-9.3864399,4.5,5540.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Creamery Bar & Restaurant,"Old Bunratty Rd, Bunratty East, Bunratty, Co. Clare, V95 CC85, Ireland",52.6965103,-8.8134336,4.4,1922.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+O'Dea's,"66 O'Connell Street, Clonroad Beg, Ennis, Co. Clare, V95 C6C4, Ireland",52.8416217,-8.983753499999999,4.9,108.0,,"bar,point_of_interest,establishment",google
+Shortts Bar & Lounge,"Main Street, Baurroe, Feakle, Co. Clare, Ireland",52.9259084,-8.6492197,4.8,24.0,2.0,"bar,point_of_interest,establishment",google
+Monks Ballyvaughan,"The Pier, Lisnanard, Ballyvaughan, Co. Clare, H91 W9TN, Ireland",53.119661,-9.1543036,4.6,2523.0,,"bar,lodging,restaurant,food,point_of_interest,establishment",google
+Roadside Tavern Lisdoonvarna,"Kincora Rd, Rathbaun, Lisdoonvarna, Co. Clare, V95 T85K, Ireland",53.02849310000001,-9.290708799999999,4.6,1017.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+JP Clarke's,"Bunratty West, Bunratty, Co. Clare, V95 K727, Ireland",52.6990606,-8.815916,4.4,1352.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Brogan's,"24 O'Connell Street, Clonroad Beg, Ennis, Co. Clare, V95 XRW8, Ireland",52.8435084,-8.9826747,4.6,2197.0,2.0,"restaurant,food,point_of_interest,establishment",google
+Hassetts Lounge Bar,"Barefield Or Gortlumman, Barefield, Co. Clare, V95 YX37, Ireland",52.88768469999999,-8.947351,4.6,104.0,,"bar,point_of_interest,establishment",google
+"The Burren Inn, Tubber","The Burren Inn, Carrowcraheen, Tubber, Co. Clare, H91 K2D3, Ireland",52.9957019,-8.8908094,4.9,112.0,,"bar,cafe,lodging,store,food,point_of_interest,establishment",google
+Clare Island Community Centre Anchor Bar& Bistro,"Clare Island, Capnagower, Westport, Co. Mayo, Ireland",53.8026703,-9.952776799999999,4.7,163.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+Linnane's Lobster Bar,"Ballyvelaghan, New Quay, Co. Clare, Ireland",53.1559592,-9.075834799999999,4.6,2135.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Fanny O Dea's,"Lissycasey, Ennis, Co. Clare, V95 DX08 GPS 52.738998 - 9, Lissycasey, V95 DX08, Ireland",52.7392061,-9.172993199999999,4.6,863.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+Gallagher's of Bunratty,"Bunratty West, Bunratty, Co. Clare, V95 K727, Ireland",52.69917299999999,-8.815980999999999,4.5,366.0,2.0,"restaurant,food,point_of_interest,establishment",google
+Knox's Pub & The Storehouse Restaurant,"18 Abbey St, Clonroad Beg, Ennis, Co. Clare, V95 AX83, Ireland",52.8449572,-8.9824726,4.5,1961.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Vaughans Anchor Inn,"Main St, Liscannor, Co. Clare, V95 FN5R, Ireland",52.9385814,-9.390816899999999,4.5,1230.0,,"restaurant,lodging,bar,food,point_of_interest,establishment",google
+Cafe Aroma,"Bank Pl, Clonroad Beg, Ennis, Co. Clare, Ireland",52.84447220000001,-8.98335,4.7,854.0,1.0,"cafe,restaurant,food,point_of_interest,establishment",google
+Fitz's Pub,"Hotel Doolin, Rivervale, Doolin, Co. Clare, Ireland",53.0160024,-9.3770762,4.3,1322.0,2.0,"bar,point_of_interest,establishment",google
+Vaughan's Pub Kilfenora,"Main Street, Kilcarragh, Kilfenora, Co. Clare, V95 DT8K, Ireland",52.9900262,-9.2197012,4.7,704.0,,"restaurant,lodging,bar,food,point_of_interest,establishment",google
+Shannigans Gastro Pub,"The Inn at, Dromoland, Newmarket on Fergus, Co. Clare, V95 EPF5, Ireland",52.7895638,-8.9149016,4.1,99.0,,"bar,restaurant,food,point_of_interest,establishment",google
+The Old Lodge Gastro Pub,"Ballycasey, Ballycasey More, Shannon, Co. Clare, V14 A336, Ireland",52.7148742,-8.861950799999999,4.4,434.0,2.0,"restaurant,food,point_of_interest,establishment",google
+Kenny's Bar,"Main St, Dough, Lahinch, Co. Clare, Ireland",52.9317204,-9.345985599999999,4.6,1111.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Ivy Cottage,"Fisher St, Doonmacfelim, Doolin, Co. Clare, Ireland",53.0127092,-9.3852801,4.7,1456.0,2.0,"restaurant,cafe,food,point_of_interest,establishment",google
+Barrtrá Seafood Restaurant,"Barrtrá, Lahinch, Co. Clare, Ireland",52.9112612,-9.3581291,4.6,384.0,2.0,"restaurant,bar,food,point_of_interest,establishment",google
+The Terrace Bar & Kitchen,"Shannon Town Centre, Tullyvarraga, Shannon, Co. Clare, V14 KD50, Ireland",52.71078869999999,-8.8801927,4.6,67.0,,"restaurant,food,point_of_interest,establishment",google
+Morrissey's of Doonbeg,"Main St, Doonbeg, Co. Clare, V15 W674, Ireland",52.7309266,-9.5243905,4.6,346.0,2.0,"restaurant,food,point_of_interest,establishment",google
+Egan's Bar,"14 Main St, Liscannor, Co. Clare, V95 TX33, Ireland",52.9386546,-9.3918468,4.8,207.0,2.0,"bar,point_of_interest,establishment",google
+Gleesons Bar,"Frederick Square, Ieverstown, Sixmilebridge, Co. Clare, Ireland",52.7431096,-8.7723666,4.7,198.0,2.0,"bar,point_of_interest,establishment",google
+Flanagans Bar,"Main St, Dough, Lahinch, Co. Clare, Ireland",52.9331198,-9.345927999999999,4.2,187.0,2.0,"bar,point_of_interest,establishment",google
+Nuala's Bar & Restaurant,"Tomgraney, Tuamgraney, Co. Clare, V94 YT96, Ireland",52.8987266,-8.540447499999999,4.5,887.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Pumphouse Bar,"Kilmurry, Sixmilebridge, Co. Clare, V95 CDE4, Ireland",52.7769472,-8.7826864,4.7,51.0,,"bar,point_of_interest,establishment",google
+Oar Restaurant & Rooms,"Killilagh, Roadford, Co. Clare, V95 KV02, Ireland",53.0204021,-9.3725959,4.9,215.0,,"restaurant,food,point_of_interest,establishment",google
+Tubridy's Bar & Restaurant,"Main St, Doonbeg, Co. Clare, V15 T273, Ireland",52.73057180000001,-9.5269873,4.6,358.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Murty Browne's Pub,"Tullycreen Upper, Co. Clare, Ireland",52.69210380000001,-9.3479507,4.8,80.0,2.0,"bar,point_of_interest,establishment",google
+Cooley's House,"What, Main St, Ennistimon, Ennistymon, Co. Clare, V95 K5H0, Ireland",52.9406544,-9.2935974,4.7,231.0,2.0,"bar,point_of_interest,establishment",google
+Abbey Tavern Bar & Bistro,"Quin Rd, Quin, Ennis, Co. Clare, Ireland",52.8174973,-8.8639417,4.7,548.0,2.0,"bar,point_of_interest,establishment",google
+The Corner Bar,"Killadysert, Kildysart, Co. Clare, Ireland",52.6739158,-9.107309299999999,4.9,43.0,,"bar,point_of_interest,establishment",google
+The Wild Atlantic Lodge,"Main Street, Knocknagroagh, Ballyvaughan, Co. Clare, Ireland",53.115786,-9.148145,4.5,429.0,,"bar,restaurant,food,lodging,point_of_interest,establishment",google
+Nora Culligans,"26 Abbey St, Clonroad Beg, Ennis, Co. Clare, V95 T446, Ireland",52.84512100000001,-8.982178,4.5,578.0,2.0,"bar,point_of_interest,establishment",google
+The Quilty Tavern,"Ennis Rd, Quilty West, Ennis, Co. Clare, Ireland",52.8171239,-9.4558736,4.6,204.0,,"bar,restaurant,food,lodging,point_of_interest,establishment",google
+🌟Hassetts/Le Chéile,"Barefield Or Gortlumman, Barefield, Co. Clare, V95 YX37, Ireland",52.88768469999999,-8.947351,4.6,240.0,2.0,"cafe,restaurant,food,point_of_interest,establishment",google
+Fogarty's Pub,"1 Main Street, Crusheen, Co. Clare, V95 C430, Ireland",52.9386918,-8.8972055,4.7,86.0,1.0,"bar,point_of_interest,establishment",google
+Copper Jug,"Courtview, Lifford, Co. Clare, Ireland",52.8483573,-8.9815913,4.6,151.0,1.0,"cafe,food,store,point_of_interest,establishment",google
+Lucas Bar,"74 Parnell St, Clonroad Beg, Ennis, Co. Clare, V95 X754, Ireland",52.84358959999999,-8.9869,4.7,438.0,1.0,"bar,point_of_interest,establishment",google
+Pot Duggans,"New Rd, Ennistimon, Ennistymon, Co. Clare, Ireland",52.9390222,-9.2933436,4.5,347.0,,"bar,spa,health,restaurant,food,point_of_interest,establishment",google
+Preachers Pub,"Temple Gate Hotel The Square Ennis V95 HOXK, Ennis, Co. Clare, V95 PX64, Ireland",52.84360359999999,-8.981364,4.4,232.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Marrinan's,"Main St, Moymore, Co. Clare, Ireland",52.9416829,-9.293528499999999,4.9,18.0,,"bar,point_of_interest,establishment",google
+Friel's Pub (Lynch's),"Mullagh Rd, Leagard North, Miltown Malbay, Co. Clare, V95 C861, Ireland",52.8543742,-9.401361999999999,4.8,276.0,1.0,"bar,point_of_interest,establishment",google
+O'Donohues Pub,"Craggagh, Fanore, Co. Clare, H91 DE29, Ireland",53.1016284,-9.296841299999999,4.6,559.0,2.0,"restaurant,food,point_of_interest,establishment",google
+Pepper's Bar & Restaurant,"Feakle, Feakle East, Co. Clare, V94 DV26, Ireland",52.9309637,-8.6369774,4.7,347.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Abbey Bar and Restaurant,"Abbey Street Car Park, 42 Abbey St, Clonroad Beg, Ennis, Co. Clare, V95 CV04, Ireland",52.8455537,-8.982073699999999,4.4,933.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Brass Fox Wicklow,"14-15 Leitrim Pl, Corporation Murragh, Wicklow, A67 Y429, Ireland",52.9831105,-6.0419554,4.2,1863.0,2.0,"restaurant,bar,food,point_of_interest,establishment",google
+O’Sheas Corner,"Abbey St, Ballynerrin Lower, Wicklow, A67 TR25, Ireland",52.9806225,-6.0464739,4.6,581.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Phil Healy's Pub,"Fitzwilliam Square, Wicklow, Ireland",52.9807152,-6.0427705,4.5,781.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Bridge Tavern,"Bridge St, Wicklow, Ireland",52.9810139,-6.0420639,4.2,1733.0,,"lodging,bar,restaurant,food,point_of_interest,establishment",google
+The High Court,"Market Square, Corporation Lands, Wicklow, Ireland",52.9795045,-6.0378056,4.6,194.0,2.0,"bar,point_of_interest,establishment",google
+The Wicklow Arms,"Wicklow Arms Complex, Delgany, Co. Wicklow, A63 W953, Ireland",53.13300169999999,-6.0920879,4.6,411.0,2.0,"night_club,bar,restaurant,food,point_of_interest,establishment",google
+Wicklow Heather Restaurant | Glendalough,"Glendalough Road, Brockagh, Laragh, Co. Wicklow, Ireland",53.008741,-6.300706099999999,4.6,4875.0,2.0,"restaurant,food,point_of_interest,establishment",google
+Fitzpatricks Bar,"Abbey St, Wicklow, Ireland",52.9806526,-6.044197,4.5,169.0,2.0,"bar,point_of_interest,establishment",google
+"Mickey Finn's Pub, Wicklow","Main Street, Redcross, Co. Wicklow, A67 H799, Ireland",52.88940040000001,-6.145133899999999,4.5,566.0,2.0,"restaurant,bar,food,point_of_interest,establishment",google
+The Growlerman Bar (O'Connors),"Abbey St, Wicklow, Ireland",52.98075050000001,-6.045103399999999,5.0,33.0,1.0,"bar,point_of_interest,establishment",google
+The Dying Cow,"Unnamed Rd, Co., Wicklow, Ireland",52.7818603,-6.520877199999999,4.8,351.0,1.0,"bar,point_of_interest,establishment",google
+Tá Sé's,"1 Market St, Corporation Lands, Wicklow, A67 PD89, Ireland",52.9796623,-6.0372505,4.5,115.0,1.0,"bar,point_of_interest,establishment",google
+Egans Bar,"Park, Park Bridge, Co. Wicklow, Y21 Y7E8, Ireland",52.728178,-6.5948544,4.8,102.0,1.0,"bar,grocery_or_supermarket,store,food,point_of_interest,establishment",google
+The WoodPecker Sports Bar Ashford,"Ashford Square, Ballinalea Rd, Ashford, Co. Wicklow, Ireland",53.007386,-6.109171,4.6,376.0,2.0,"bar,point_of_interest,establishment",google
+West Wicklow House Blessington,"Main St, Blessington, Co. Wicklow, Ireland",53.1715091,-6.5320291,4.4,1395.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Grove Bar,"Willow Grove, Killickabawn, Delgany, Co. Wicklow, A63 XY89, Ireland",53.1221641,-6.1100012,4.7,779.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+N11 at the Ashford House,"R772, Ballinahinch, Ashford, Co. Wicklow, Ireland",53.01303,-6.1078366,4.4,641.0,2.0,"restaurant,bar,food,point_of_interest,establishment",google
+Byrne & Woods Bar & Restaurant,"Roundwood, Oldtown, Roundwood, Co. Wicklow, Ireland",53.061747,-6.224298,4.3,745.0,2.0,"restaurant,bar,food,point_of_interest,establishment",google
+O'Keeffe's Pub,"Knockananna, Co. Wicklow, Y14 D519, Ireland",52.8727071,-6.496438599999999,4.9,167.0,1.0,"bar,point_of_interest,establishment",google
+Black Castle,"62 Main St, Corporation Lands, Wicklow, Ireland",52.98053170000001,-6.0419282,4.6,21.0,,"bar,point_of_interest,establishment",google
+The Horse and Hound Delgany,"Convent Road, Co. Wicklow, A63 DY20, Ireland",53.13373319999999,-6.090668,4.5,728.0,,"lodging,bar,restaurant,food,point_of_interest,establishment",google
+Jack White's Inn,"Junction 19, M11, Ballynapark, Brittas Bay, Co. Wicklow, A67 HE06, Ireland",52.8820028,-6.0989723,4.2,2854.0,2.0,"restaurant,food,point_of_interest,establishment",google
+The Coach House,"Main St, Togher Beg, Roundwood, Co. Wicklow, A98 P635, Ireland",53.0644785,-6.224498,4.2,1129.0,,"lodging,bar,restaurant,food,point_of_interest,establishment",google
+"O'Connor's Bar & Lounge, Tinahely, Dwyer Square","Dwyer Square, Tinahely, Co. Wicklow, Y14 EW68, Ireland",52.79943979999999,-6.4636111,4.6,335.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Wicklow Brewery,"Main Street, Redcross, Co. Wicklow, Ireland",52.8895102,-6.145222599999999,4.6,189.0,,"bar,restaurant,food,point_of_interest,establishment",google
+The Hollywood Inn,"The Hollywood Inn, Hollywood Upper, Hollywood, Co. Wicklow, Ireland",53.0925598,-6.5967783,4.6,1037.0,2.0,"bar,point_of_interest,establishment",google
+Butler & Barry,"Strand Rd, Bray, Co. Wicklow, Ireland",53.203491,-6.0981765,4.4,2775.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Actons Country Pub and Brewery,"Macreddin West, Wicklow, Ireland",52.8800684,-6.3303341,4.4,19.0,,"bar,point_of_interest,establishment",google
+The Beach House,"The Harbour, Rathdown Lower, Greystones, Co. Wicklow, Ireland",53.149955,-6.0663655,4.2,1631.0,2.0,"bar,point_of_interest,establishment",google
+Johnnie Fox's Pub,"Glencullen, Co. Dublin, Ireland",53.2217107,-6.2191994,4.6,12364.0,2.0,"tourist_attraction,bar,restaurant,food,point_of_interest,establishment",google
+The Roundwood Inn,"The Roundwood Inn, Ashtown Or Ballinafunshoge, Roundwood, Co. Wicklow, A98 VH73, Ireland",53.0647701,-6.2247342,4.4,449.0,2.0,"restaurant,food,point_of_interest,establishment",google
+The Harbour Bar,"1 Strand Rd, Bray, Co. Wicklow, A98 D308, Ireland",53.2072964,-6.1021094,4.7,3131.0,2.0,"liquor_store,bar,store,point_of_interest,establishment",google
+Hollywood Cafe,"Knockroe, Hollywood, Co. Wicklow, W91 RYY9, Ireland",53.0917526,-6.599641699999999,4.7,1450.0,2.0,"cafe,restaurant,food,point_of_interest,establishment",google
+The Old Ship Inn,"44 Main St, Arklow, Co. Wicklow, Y14 A7X3, Ireland",52.7983211,-6.1537546,4.6,669.0,2.0,"restaurant,bar,food,point_of_interest,establishment",google
+Fenton's Imaal Bar & Lounge Glen of Imaal Bar,"Colliga, Co. Wicklow, Ireland",52.9837993,-6.5525321,4.5,188.0,1.0,"bar,point_of_interest,establishment",google
+The Martello Bar,"47 Strand Rd, Bray, Co. Wicklow, A98 P7X4, Ireland",53.2020187,-6.097988900000001,4.4,1958.0,,"lodging,bar,restaurant,food,point_of_interest,establishment",google
+Blue Seafood & Bistro Restaurant,"S Quay, Corporation Lands, Wicklow, Ireland",52.9802893,-6.0388588,4.8,237.0,,"restaurant,food,point_of_interest,establishment",google
+The Castle Inn Wicklow,"Main street, Newcastle Middle, Newcastle, Co. Wicklow, A63 Y673, Ireland",53.0714587,-6.0646624,4.7,476.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+Clubhouse Bar & Restaurant,"Dunbur Rd, Corporation Lands, Wicklow, Ireland",52.9750773,-6.0259828,4.6,7.0,,"restaurant,food,point_of_interest,establishment",google
+The Mount Kennedy Inn,"Main St, Newtown Mt. Kennedy, Newtown Mount Kennedy, Co. Wicklow, Ireland",53.0909646,-6.111922499999999,4.5,614.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+Hannahs Restaurant,"57 Main St, Corporation Lands, Wicklow, A67 YH90, Ireland",52.9804582,-6.041511499999999,4.6,249.0,1.0,"cafe,food,point_of_interest,establishment",google
+Opera Wicklow,"11 Abbey St, Wicklow, A67 KF58, Ireland",52.9808378,-6.044437299999999,4.4,236.0,2.0,"bakery,store,food,point_of_interest,establishment",google
+Bere Cafe Market Square Wicklow Town Co.Wicklow,"Corporation Lands, Wicklow, Ireland",52.9798334,-6.0378137,4.7,66.0,,"cafe,food,point_of_interest,establishment",google
+The Cartoon Inn,"28 Main St, Rathdrum, Co. Wicklow, A67 YK61, Ireland",52.9308682,-6.2316151,4.4,154.0,1.0,"bar,point_of_interest,establishment",google
+Kavanagh's Vartry House,"Vartry House (Kavanagh's Pub, Roundwood, Bray, Co. Wicklow, A98 K611, Ireland",53.06146159999999,-6.2242256,4.5,276.0,1.0,"restaurant,food,point_of_interest,establishment",google
+"The Grey Dog Cafe, Pizza & Tacos","Leitrim Pl, Corporation Murragh, Wicklow, A67 Y429, Ireland",52.9831768,-6.041728399999999,4.1,339.0,2.0,"cafe,restaurant,store,food,point_of_interest,establishment",google
+Wicklow Inspired Cafe,"Unit 1, S Quay, Corporation Lands, Wicklow, A67 FD80, Ireland",52.98037859999999,-6.0400619,4.9,201.0,,"cafe,store,food,point_of_interest,establishment",google
+The Gin Mill,"18 Main St, Arklow, Co. Wicklow, Y14 R867, Ireland",52.7981171,-6.154832799999999,4.6,309.0,1.0,"bar,point_of_interest,establishment",google
+O'Toole's Traditional Bar,"Main St, Aughrim Lower, Aughrim, Co. Wicklow, Ireland",52.8557226,-6.3275625,4.7,174.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Firehouse Bakery,"Abbey St, Ballynerrin Lower, Wicklow, A63 N738, Ireland",52.98056649999999,-6.0459903,4.6,341.0,2.0,"cafe,food,point_of_interest,establishment",google
+The Coffee Shop,"Fitzwilliam Square, Wicklow, A67 EP95, Ireland",52.9808461,-6.043308100000001,4.4,430.0,2.0,"cafe,restaurant,store,food,point_of_interest,establishment",google
+The Good Life Coffee Shop,"Unit 2, South Quay House, Corporation Lands, Wicklow, A67 R286, Ireland",52.9806558,-6.0414461,4.9,119.0,,"cafe,bakery,home_goods_store,store,food,point_of_interest,establishment",google
+"Le Marche, Lebanese Restaurant","Abbey St, Ballynerrin Lower, Wicklow, A67 XD89, Ireland",52.9806097,-6.0456864,4.8,245.0,1.0,"cafe,restaurant,store,food,point_of_interest,establishment",google
+The Hen & Hog,"2V7V+G2, Ballinahinch, Ashford, Co. Wicklow, Ireland",53.0138735,-6.1074949,4.4,208.0,,"cafe,store,food,point_of_interest,establishment",google
+Wilde's Bar & Restaurant Gastro Pub,"73 Strand Rd, Bray, Co. Wicklow, A98 PD00, Ireland",53.1986114,-6.095652299999999,4.3,394.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Dockyard No.8,"Harbour Industrial Estate, Harbour Road, Bray, Co. Wicklow, Ireland",53.207541,-6.1022588,4.6,1476.0,2.0,"restaurant,food,point_of_interest,establishment",google
+Druid's Well Pub,"Main St, Kilmacullagh, Newtown Mount Kennedy, Co. Wicklow, A63 C965, Ireland",53.0888304,-6.1097075,4.3,40.0,,"bar,point_of_interest,establishment",google
+Fitzgerald's Bar & Lounge,"Kilmagig Lower, Avoca, Co. Wicklow, Ireland",52.8570559,-6.2129148,4.3,49.0,,"bar,point_of_interest,establishment",google
+Chester Beatty Inn,"Main St, Ashford, Co. Wicklow, A67 VK09, Ireland",53.0111915,-6.1086071,4.6,1382.0,,"lodging,bar,restaurant,food,point_of_interest,establishment",google
+Bates Nua Restaurant Rathdrum,"Market Square, 3 market square, Rathdrum, Co. Wicklow, Ireland",52.9308788,-6.231198699999999,4.5,124.0,,"restaurant,food,point_of_interest,establishment",google
+The Tavern Bar & Restaurant,"Murrisk, Westport, Co. Mayo, Ireland",53.7782685,-9.6309495,4.7,1377.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Barrel & Castle,"Linenhall St, Knockthomas, Castlebar, Co. Mayo, Ireland",53.8584363,-9.298310899999999,4.3,125.0,2.0,"bar,point_of_interest,establishment",google
+Bungalow Bar,"Bridge Street, Knockacroghery, Castlebar, Co. Mayo, Ireland",53.8575575,-9.2976925,4.7,164.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Irish House Bar,"Ellison St, Knockacroghery, Castlebar, Co. Mayo, F23 NX73, Ireland",53.855829,-9.2995526,4.6,633.0,1.0,"bar,point_of_interest,establishment",google
+Nevin's Newfield Inn,"Roskeen, Newport, Co. Mayo, F28 56K1, Ireland",53.9036982,-9.6896366,4.8,1906.0,2.0,"restaurant,food,point_of_interest,establishment",google
+"Lough Inn Restaurant, Farm and Pub","Cloonlagheen, Partry, Co. Mayo, Ireland",53.6786134,-9.2709963,4.7,383.0,1.0,"restaurant,bar,food,point_of_interest,establishment",google
+Pat Cohan's Gastro Pub - The Quiet Man Bar,"Main St, Cong South, Cong, Co. Mayo, F31 XR57, Ireland",53.5407754,-9.2862113,4.5,581.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+House of Plates,"Upper Chapel St, Garryduff, Castlebar, Co. Mayo, Ireland",53.8576443,-9.3016209,4.7,569.0,2.0,"restaurant,food,point_of_interest,establishment",google
+Corley's Bar,"Abbey Lodge, Ballintober, Co. Mayo, F12 EH24, Ireland",53.7573596,-9.2823544,4.9,183.0,2.0,"bar,point_of_interest,establishment",google
+The Merry Monk,"Killala Rd, Kilmoremoy, Ballina, Co. Mayo, F26 D938, Ireland",54.1293969,-9.1628737,4.4,787.0,,"restaurant,bar,food,lodging,point_of_interest,establishment",google
+Mellett's Emporium,"Market St, Swineford, Co. Mayo, F12 D5W8, Ireland",53.94308940000001,-8.950526199999999,4.8,331.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Dining Room,"Bridge Street, Gorteendrunagh, Castlebar, Co. Mayo, F23 HY05, Ireland",53.8573095,-9.297630500000002,4.8,365.0,2.0,"restaurant,food,point_of_interest,establishment",google
+"Ted's Bar, Restaurant and Venue","Cashel South, Achill, Co. Mayo, F28 AX57, Ireland",53.95202399999999,-9.971494,4.6,929.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Cot and Cobble,"Clare St, Abbeyhalfquarter, Ballina, Co. Mayo, F26 E2V5, Ireland",54.11569249999999,-9.1468811,4.6,1554.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Bessies Bar,"Ballinlena, Co. Mayo, Ireland",54.273559,-9.210043599999999,4.9,46.0,,"bar,point_of_interest,establishment",google
+Paddy's Bar and Restaurant,"Lower Churchfield, Churchfield Lower, Tourmakeady, Co. Mayo, Ireland",53.6349904,-9.3820404,4.7,227.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Paddy Morans Pub,"Saint Helena's Apartments, 23 Rush St, Knockthomas, Castlebar, Co. Mayo, F23 H224, Ireland",53.85830120000001,-9.296862899999999,4.6,91.0,1.0,"bar,point_of_interest,establishment",google
+The Brewery,"7, 9 Mill St, Cahernamart, Westport, Co. Mayo, F28 WV10, Ireland",53.798279,-9.522447999999999,4.8,88.0,1.0,"bar,point_of_interest,establishment",google
+Cox's Restaurant & Bars,"Tucker St, Garryduff, Castlebar, Co. Mayo, Ireland",53.8584532,-9.298984899999999,4.1,544.0,2.0,"restaurant,bar,food,point_of_interest,establishment",google
+Gielty's Bar and Restaurant,"Main Street, Dooagh, Achill Island, Co. Mayo, Ireland",53.9731969,-10.1364686,4.3,1231.0,2.0,"bar,point_of_interest,establishment",google
+Dillon's Bar & Restaurant,"Dillon Terrace, Ballina, Co. Mayo, F26 H2X0, Ireland",54.1154497,-9.1502701,4.8,983.0,2.0,"restaurant,food,point_of_interest,establishment",google
+Lynott's Pub,"Cashel, Bunacurry, Co. Mayo, Ireland",53.9631233,-9.9770799,4.8,334.0,1.0,"bar,point_of_interest,establishment",google
+J.J. O'Malley's,"Bridge St, Cahernamart, Westport, Co. Mayo, Ireland",53.7986111,-9.5227778,4.5,989.0,2.0,"restaurant,bar,food,point_of_interest,establishment",google
+Maire Lukes Bar and Restaurant,"Gortmore, Tourmakeady, Co. Mayo, Ireland",53.6128115,-9.416893199999999,4.7,216.0,2.0,"bar,point_of_interest,establishment",google
+Mick Byrne's Bar,"Bridge Street,, Castlebar, Co. Mayo, Ireland",53.8573655,-9.297561,4.8,311.0,1.0,"bar,point_of_interest,establishment",google
+Matt Molloy's,"Bridge St, Cahernamart, Westport, Co. Mayo, Ireland",53.7991903,-9.522584,4.7,2259.0,2.0,"bar,point_of_interest,establishment",google
+Cullen's at the Cottage,"Ashford Castle Dr, Estate, Cong, Co. Mayo, Ireland",53.5359803,-9.2819583,4.6,91.0,4.0,"restaurant,food,point_of_interest,establishment",google
+O'D's Bar,"Main St, Belmullet, Co. Mayo, Ireland",54.2238878,-9.988581199999999,4.8,89.0,,"bar,point_of_interest,establishment",google
+An Port Mór Restaurant,"1 Brewery Place, (Adjacent to Bridge Street), Westport, Co. Mayo, F28 KP70, Ireland",53.7990536,-9.5219466,4.6,574.0,3.0,"restaurant,food,point_of_interest,establishment",google
+Bar One,"BAR ONE, 2 Rush St, Knockthomas, Castlebar, Co. Mayo, F23 RW68, Ireland",53.8581012,-9.2967785,4.6,921.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+McDonnells Bar & Undertakers,"Lower Barrack St, Belmullet, Co. Mayo, Ireland",54.2235921,-9.986705299999999,4.8,238.0,1.0,"bar,point_of_interest,establishment",google
+The Gráinne Uaile,"Medlicott Street, Carrowbaun, Newport, Co. Mayo, Ireland",53.8832083,-9.5458644,4.6,1011.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+McLoughlins Bar,"Sraheens, Achill, Co. Mayo, Ireland",53.9302516,-9.930239799999999,4.6,258.0,1.0,"bar,point_of_interest,establishment",google
+Connollys Pub/Teach Chonghóile,"Carrownaglogh, Stonefield, Co. Mayo, F26 XN62, Ireland",54.3110085,-9.8249997,5.0,53.0,1.0,"bar,point_of_interest,establishment",google
+The Helm Westport,"The Quay, Cloonmonad, Westport, Co. Mayo, Ireland",53.8002045,-9.5476672,4.7,1739.0,,"restaurant,bar,food,lodging,point_of_interest,establishment",google
+Campbells at the Reek,"00, Bellataleen, Murrisk, Co. Mayo, F28 H990, Ireland",53.7795759,-9.6389293,4.5,389.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Rouse's Bar,"53 Pearse St, Ballina, Co. Mayo, F26 T042, Ireland",54.1138541,-9.15493,4.7,359.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Amethyst Bar,"Keel East, Keel, Co. Mayo, F28 YV12, Ireland",53.9743365,-10.0856137,4.6,1512.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Porterhouse,"Bridge St, Cahernamart, Westport, Co. Mayo, Ireland",53.7992973,-9.522573399999999,4.7,871.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Kilkennys Bar,"R329, Co. Mayo, Ireland",53.7858396,-8.9239239,4.4,45.0,,"bar,point_of_interest,establishment",google
+Old Arch Bar & Bistro,"James St, Clare, Claremorris, Co. Mayo, Ireland",53.7188101,-8.9995131,4.6,928.0,2.0,"restaurant,food,point_of_interest,establishment",google
+The Lodge,"Cloghans, Co. Mayo, Ireland",54.0590996,-9.2170411,4.8,78.0,1.0,"bar,point_of_interest,establishment",google
+Staunton's Pub,"R335, Thornhill, Lecanvey, Co. Mayo, Ireland",53.7795653,-9.6866349,4.8,252.0,1.0,"bar,point_of_interest,establishment",google
+Cobbler's Bar & Courtyard,"10 Octagon, Cahernamart, Westport, Co. Mayo, Ireland",53.7990828,-9.525144599999999,4.4,725.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Shamrock Bar,"Breaghwy, Castlebar, Co. Mayo, Ireland",53.84762929999999,-9.239269,4.7,40.0,,"bar,point_of_interest,establishment",google
+Cawleys of Rakestreet,"Kilmurry More, Rakestreet, Co. Mayo, F26 V2P5, Ireland",54.0711775,-9.3547615,4.7,90.0,1.0,"hardware_store,liquor_store,cafe,bar,grocery_or_supermarket,store,food,point_of_interest,establishment",google
+McGing's Bar,"High St, Cahernamart, Westport, Co. Mayo, Ireland",53.7979018,-9.5230971,4.8,412.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+Village Inn | Quality Pubs Mayo,"Church St, Townplots West, Killala, Co. Mayo, F26 V0H7, Ireland",54.2126246,-9.2214121,4.6,299.0,1.0,"bar,point_of_interest,establishment",google
+The Quays Bar & Beer Garden Westport,"The Quay Harbour View, Cloonmonad, Westport Quay, Co. Mayo, Ireland",53.7984805,-9.551963299999999,4.6,219.0,,"bar,restaurant,food,point_of_interest,establishment",google
+Lyons Pub,"Lisnamoyle, Roundfort, Co. Mayo, F12 A462, Ireland",53.6378598,-9.1038275,4.8,28.0,,"bar,point_of_interest,establishment",google
+Blue Serenade Restaurant,"Tucker St, Carrowncurry, Castlebar, Co. Mayo, F23 XR80, Ireland",53.8586082,-9.298825299999999,4.6,181.0,,"restaurant,food,point_of_interest,establishment",google
+John McHale,"Newline, Carrowncurry, Castlebar, Co. Mayo, Ireland",53.860271,-9.2982249,4.6,339.0,1.0,"bar,point_of_interest,establishment",google
+Tolster's Bar,"Spencer St, Curragh, Castlebar, Co. Mayo, Ireland",53.8542043,-9.2964486,4.7,187.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+Bridge St Bar,"Bridge Street, Gporteendrunagh, Castlebar, Co. Mayo, Ireland",53.8574502,-9.297456799999999,4.6,629.0,2.0,"bar,point_of_interest,establishment",google
+TJ Gibbons' Bar,"Shrule, Co. Mayo, Ireland",53.5192067,-9.0868361,4.7,59.0,1.0,"bar,point_of_interest,establishment",google
+Key West Bar,"Derrycoosh, Co. Mayo, Ireland",53.8508089,-9.361829799999999,4.7,56.0,1.0,"bar,point_of_interest,establishment",google
+P. DAN'S Bar and Restaurant,"Killadoon, Louisburgh, Co. Mayo, F28 DA31, Ireland",53.70539549999999,-9.9019097,4.4,178.0,,"restaurant,lodging,food,point_of_interest,establishment",google
+Lydon's Bar,"Circular Rd, Cong North, Cong, Co. Mayo, F31 V624, Ireland",53.541837,-9.2877891,4.3,23.0,,"restaurant,food,point_of_interest,establishment",google
+Carty's Bar & Lounge - Knock,"Carrowmore North, Carrowmore, Knock, Co. Mayo, F12 VP65, Ireland",53.797476,-8.9177555,4.9,7.0,,"bar,point_of_interest,establishment",google
+The High Chaparral,"Gweesalia, Co. Mayo, Ireland",54.112066,-9.8983493,5.0,20.0,,"bar,point_of_interest,establishment",google
+Geoff's Cafe Bar,"9 John St, Waterford, X91 WP98, Ireland",52.2580795,-7.1119571,4.6,2063.0,2.0,"bar,cafe,restaurant,food,point_of_interest,establishment",google
+The Reg,"2 The Mall, Waterford, X91 W866, Ireland",52.2603237,-7.1054542,4.4,1855.0,2.0,"restaurant,night_club,bar,food,point_of_interest,establishment",google
+The Cove Bar,"Dunmore Rd, Ballynakill, Waterford, Ireland",52.2476995,-7.0846646,4.6,691.0,2.0,"bar,point_of_interest,establishment",google
+Tully's Bar Waterford,"37 O'Connell St, Trinity Without, Waterford, X91 AY62, Ireland",52.2622053,-7.1147241,4.6,771.0,2.0,"bar,point_of_interest,establishment",google
+Grattan Bar,"1 &2, Bridge St, Waterford, X91 YD52, Ireland",52.2638983,-7.1192518,4.8,912.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Three Shippes,"18 William St, Newtown, Waterford, X91 KX20, Ireland",52.2579637,-7.1032448,4.4,563.0,2.0,"bar,point_of_interest,establishment",google
+The Gingerman,"6 Arundel Ln, Waterford, X91 X327, Ireland",52.260493,-7.1112438,4.5,1333.0,2.0,"bar,point_of_interest,establishment",google
+Ruby Lounge + kitchen & Monaco Tom's Bar,"Ardkeen roundabout, Dunmore Rd, Farranshoneen, Waterford, Ireland",52.24728589999999,-7.084815499999999,4.4,1205.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+itty bittys,"Bank Ln, Waterford, Ireland",52.2593205,-7.106186699999999,4.4,299.0,2.0,"bar,point_of_interest,establishment",google
+Jack Meade's Bar & Beer Garden,"Ballycanvan Little, Cheekpoint, Co. Waterford, X91 NY64, Ireland",52.2359527,-7.0339956,4.5,1906.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+Henry Downes,"10 Thomas St, Trinity Without, Waterford, Ireland",52.26231869999999,-7.117454899999999,4.7,262.0,2.0,"bar,point_of_interest,establishment",google
+The Holy Cross,"Holycross, Butlerstown North, Co. Waterford, Ireland",52.2383578,-7.178741199999998,4.4,1053.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Phil Grimes,"60 Johnstown, Waterford, X91 AF10, Ireland",52.2552604,-7.1101655,4.7,334.0,2.0,"bar,point_of_interest,establishment",google
+kazbar,"57 John St, Waterford, X91 F974, Ireland",52.2580269,-7.1116065,4.2,983.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Woodman Bar,"43 John St, Waterford, X91 H273, Ireland",52.2571466,-7.1111574,4.4,283.0,2.0,"bar,point_of_interest,establishment",google
+Bodega,"54 John St, Waterford, X91 XW2R, Ireland",52.25783999999999,-7.111617,4.6,773.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Katty Barry’s Bar Waterford,"2 Mall Lane, Waterford, X91 EA38, Ireland",52.2596871,-7.1057973,4.5,422.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Craftsman,"THE CRAFTSMAN, Tyrone Rd, Lismore Park, Lisduggan Big, Waterford, X91 HW26, Ireland",52.2499245,-7.1391668,4.4,372.0,2.0,"bar,point_of_interest,establishment",google
+O'Sullivan's Vintage Social,"3-4 The Mall, Waterford, X91 W5TX, Ireland",52.2602415,-7.1055921,4.3,58.0,,"restaurant,bar,food,point_of_interest,establishment",google
+J. & K. Walsh Victorian Spirit Grocer,"11 Great George's St, Waterford, X91 VH93, Ireland",52.2614072,-7.1127981,4.7,482.0,2.0,"cafe,bar,store,food,point_of_interest,establishment",google
+McLeary's Restaurant,"122 Parade Quay, Waterford, X91 NN59, Ireland",52.2608489,-7.1066607,4.7,889.0,2.0,"restaurant,point_of_interest,food,establishment",google
+Momo Restaurant,"47 Patrick St, Waterford, X91 DX49, Ireland",52.2600202,-7.112477999999999,4.8,1352.0,2.0,"restaurant,point_of_interest,food,establishment",google
+The Tavern Pub,"5 Lower Yellow Rd, Clashrea, Waterford, X91 W6FH, Ireland",52.2596504,-7.1190674,4.5,172.0,2.0,"bar,point_of_interest,establishment",google
+Hook & Ladder Waterford,"2, Westgate Retail Park, Tramore Rd, Priorsknock, Waterford, X91 KH52, Ireland",52.2489777,-7.118207699999999,4.1,960.0,2.0,"cafe,restaurant,point_of_interest,food,establishment",google
+UNioN Wine Bar & Kitchen,"11 The Mall, Waterford, X91 EF2D, Ireland",52.2599627,-7.106084399999999,4.8,154.0,,"restaurant,point_of_interest,food,establishment",google
+The Tap Room,"56 Ballybricken, Trinity Without, Waterford, X91 C426, Ireland",52.2598153,-7.1156497,4.5,204.0,2.0,"bar,point_of_interest,establishment",google
+Davy Mac's Bar,"7 John's Ave, Waterford, X91 V3YR, Ireland",52.2579582,-7.1113665,4.5,284.0,2.0,"bar,point_of_interest,establishment",google
+Emiliano's Restaurant,"21 High St, Waterford, X91 YX39, Ireland",52.2604777,-7.108397,4.8,1293.0,2.0,"restaurant,point_of_interest,food,establishment",google
+The Granary Cafe,"Hanover St, Trinity Without, Waterford, Ireland",52.26242509999999,-7.1153147,4.5,660.0,2.0,"cafe,restaurant,point_of_interest,food,establishment",google
+Mansion House Bar Waterford,"39 Johnstown, Waterford, X91 WF97, Ireland",52.2543294,-7.109397299999999,4.3,396.0,2.0,"bar,point_of_interest,establishment",google
+Bishop's Palace Café,"Museum of Treasures, The Mall, Waterford, Ireland",52.2595967,-7.107475,4.5,255.0,2.0,"cafe,point_of_interest,food,establishment",google
+Burzza,"53 John St, Waterford, X91 TR94, Ireland",52.2577626,-7.111599999999999,4.5,965.0,2.0,"restaurant,point_of_interest,food,establishment",google
+The Olive Cafe,"24 Barronstrand St, Waterford, X91 PY13, Ireland",52.2608341,-7.1121155,4.6,294.0,1.0,"cafe,restaurant,point_of_interest,food,establishment",google
+Everett's Restaurant,"22 High St, Waterford, X91 Y983, Ireland",52.2604675,-7.108241199999999,4.8,372.0,,"restaurant,point_of_interest,food,establishment",google
+Revolution Craft Beer & Whiskey Bar,"The Apple Market, 19 John St, Waterford, X91 V520, Ireland",52.2574946,-7.1119169,4.4,1009.0,2.0,"restaurant,bar,point_of_interest,food,establishment",google
+The Riverside Cottage,"Knockboy Cross, Dunmore Rd, Waterford, Ireland",52.23638889999999,-7.059444399999999,4.3,854.0,2.0,"restaurant,bar,point_of_interest,food,establishment",google
+Mara,"11 O'Connell St, Trinity Without, Waterford, X91 F304, Ireland",52.2623226,-7.1156603,4.8,199.0,,"restaurant,point_of_interest,food,establishment",google
+The City Arms Gastro Bar/Bistro,"50 High St, Waterford, X91 DW64, Ireland",52.2608292,-7.110113699999999,4.2,192.0,2.0,"bar,point_of_interest,establishment",google
+Oskars,"Unit 5, Ballinakill Shopping Centre, Dunmore Rd, Ballynakill, Waterford, X91 AW72, Ireland",52.2410163,-7.067202,4.3,822.0,2.0,"restaurant,bar,point_of_interest,food,establishment",google
+La Fontana,"124 Parade Quay, Waterford, X91 YA22, Ireland",52.26076,-7.106343499999999,4.6,539.0,2.0,"restaurant,point_of_interest,food,establishment",google
+Jordan's Bar,"123 Parade Quay, Waterford, X91 CP89, Ireland",52.2608471,-7.106489,4.6,344.0,2.0,"bar,point_of_interest,establishment",google
+The Hub,"27 Michael St, Waterford, X91 DK84, Ireland",52.2584818,-7.1117466,4.4,457.0,2.0,"restaurant,bar,point_of_interest,food,establishment",google
+Dooley's Dry Dock Bar,"36 Merchants Quay, Trinity Without, Waterford, X91 P86C, Ireland",52.2628616,-7.115465299999999,4.4,215.0,2.0,"restaurant,bar,point_of_interest,food,establishment",google
+Jarrz,"38/39 John St, Waterford, X91 K5DH, Ireland",52.2568801,-7.1109971,4.8,137.0,,"bar,point_of_interest,establishment",google
+Paddy Brownes Pub,"Waterford Shopping Centre, Paddy Browne's Rd, Lisduggan, Waterford, Ireland",52.24995790000001,-7.1376655,4.3,98.0,1.0,"bar,point_of_interest,establishment",google
+The Sweep Bar,"Adamstown, Kilmeaden, Co. Waterford, X91 H588, Ireland",52.2273728,-7.231715299999999,4.6,897.0,2.0,"restaurant,bar,point_of_interest,food,establishment",google
+The Exchange,"1 Ballybricken, Trinity Without, Waterford, X91 PY96, Ireland",52.2602074,-7.1163818,4.4,154.0,1.0,"bar,point_of_interest,establishment",google
+Café & Osteria Tiramisu Da Costa Family,"Johnstown Business Park, Unit 26, Waterford, X91 R923, Ireland",52.25591420000001,-7.108357499999999,4.9,163.0,,"restaurant,cafe,point_of_interest,food,establishment",google
+The Old Ground,"10 The Glen, Trinity Without, Waterford, X91 E193, Ireland",52.2612365,-7.118837200000001,4.4,68.0,1.0,"bar,point_of_interest,establishment",google
+HEERY'S Bar & Restaurant,"10 John St, Waterford, X91 TH70, Ireland",52.258064,-7.1119064,4.3,328.0,2.0,"night_club,point_of_interest,establishment",google
+Sinnotts,"Manor St, Waterford, Ireland",52.2574423,-7.111012100000001,3.9,200.0,2.0,"night_club,bar,point_of_interest,establishment",google
+No 9 Café,"9 Barronstrand St, Waterford, X91 XW54, Ireland",52.26156229999999,-7.111818700000001,4.1,779.0,2.0,"restaurant,cafe,point_of_interest,food,establishment",google
+Munster Room Restaurant,"Ballynakill, Waterford, X91 Y722, Ireland",52.2533506,-7.0593333,4.3,7.0,,"restaurant,bar,point_of_interest,food,establishment",google
+Engine House on the Copper Coast,"The Engine House, Templeyvrick, Bunmahon, Co. Waterford, X42 RW18, Ireland",52.139229,-7.3707413,4.3,274.0,2.0,"bar,restaurant,point_of_interest,food,establishment",google
+Park Lodge Cafe,"Peoples Park, Park Rd, Newtown, Waterford, X91 AY15, Ireland",52.2573666,-7.1030894,4.6,382.0,2.0,"cafe,point_of_interest,food,establishment",google
+Nickys,"31 Mayor's Walk, Trinity Without, Waterford, Ireland",52.2583679,-7.1151544,4.5,137.0,2.0,"bar,point_of_interest,establishment",google
+Thomas Maher Bar,"20 O'Connell St, Trinity Without, Waterford, X91 HR22, Ireland",52.26200859999999,-7.1147619,4.6,243.0,,"bar,point_of_interest,establishment",google
+Alfie's Bar Ballybricken,"10 Ballybricken, Trinity Without, Waterford, X91 PK81, Ireland",52.260354,-7.117147,4.5,272.0,2.0,"bar,point_of_interest,establishment",google
+O'Donnacha's Bar & Fine Food,"Ballyduff East, Kilmeaden, Co. Waterford, X91 DF34, Ireland",52.2347148,-7.2447805,4.5,848.0,2.0,"restaurant,bar,point_of_interest,food,establishment",google
+Met Bar,"Fitzwilton Hotel, Bridge St, Gibbethill, Waterford, X91 YV58, Ireland",52.26337729999999,-7.1197067,4.5,13.0,,"restaurant,bar,point_of_interest,food,establishment",google
+McCafferty's Bar,"The Diamond, Donegal, F94 AP8W, Ireland",54.65279169999999,-8.1105158,4.6,555.0,2.0,"bar,point_of_interest,establishment",google
+Olde Castle Seafood Bar,"Castle St, Donegal, Donegal Town, Co. Donegal, Ireland",54.654489,-8.110505999999999,4.5,1785.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+McCafferty's at The Pier,"Quay St, Glebe, Donegal, F94 XWV9, Ireland",54.6528316,-8.111450099999999,3.9,18.0,,"bar,restaurant,food,point_of_interest,establishment",google
+The Reel Inn,"Bridge St, Donegal, F94 R590, Ireland",54.6546957,-8.1115032,4.8,451.0,2.0,"bar,point_of_interest,establishment",google
+"The Olde Glen Bar, Restaurant & Bia Box","Glenmenagh, Carrickart, Co. Donegal, F92 KR23, Ireland",55.1264,-7.812152999999999,4.8,661.0,2.0,"bar,point_of_interest,establishment",google
+O'Donnells Bar & Restaurant Donegal,"The diamond, Donegal, F94 AK51, Ireland",54.6541279,-8.110027400000002,4.3,180.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Harbour Bar,"Crocknamurleog, Co. Donegal, Ireland",55.19440669999999,-7.840546100000001,4.8,574.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Harbour Restaurant & Bar,"Quay St, Donegal, F94 R660, Ireland",54.6527603,-8.111121800000001,4.6,600.0,2.0,"restaurant,food,point_of_interest,establishment",google
+The Forge,"7 Meetinghouse St, Mullans, Donegal, F94 P9K7, Ireland",54.6555458,-8.1127685,4.8,195.0,1.0,"bar,point_of_interest,establishment",google
+The Salmon Inn,"Mullanasole, Co. Donegal, Ireland",54.60583,-8.1327087,4.5,201.0,2.0,"bar,point_of_interest,establishment",google
+The Reveller Bar,"Diamond, Bridge St, Donegal, Ireland",54.654138,-8.1107876,4.6,140.0,,"bar,restaurant,food,point_of_interest,establishment",google
+Old Stone,"unit 2/3 donegal carpark, Donegal, F94 T3PR, Ireland",54.6537008,-8.108261600000002,4.6,338.0,2.0,"restaurant,food,point_of_interest,establishment",google
+Quay West Restaurant Donegal Town,"Quay St, Donegal, F94 E2A2, Ireland",54.652105,-8.1112799,4.7,396.0,2.0,"restaurant,food,point_of_interest,establishment",google
+"Wilkin's Bar & Lounge | Bar & Lounge in churchhill, Donegal","Church Hill, Co. Donegal, Ireland",54.9885597,-7.8917126,4.8,170.0,1.0,"bar,night_club,point_of_interest,establishment",google
+The Rusty Mackerel,"Teelin Rd, Croaghlin, Carrick, Co. Donegal, F94 VP99, Ireland",54.63696539999999,-8.6426023,4.5,1985.0,,"bar,lodging,restaurant,food,point_of_interest,establishment",google
+Harvey’s Bar & Terrace,"Harvey's Point, Lough Eske, Friary, Donegal, F94 E771, Ireland",54.69618,-8.053192899999999,4.2,52.0,,"bar,restaurant,food,point_of_interest,establishment",google
+Chapter Twenty @ Mill Park Hotel,"The Mullins, Mullans, Donegal, F94 HD99, Ireland",54.65884519999999,-8.118176199999999,4.7,119.0,2.0,"restaurant,food,point_of_interest,establishment",google
+Mac's Bar,"Main street, Dunkineely, Co. Donegal, F94 E1VH, Ireland",54.6318115,-8.3610932,4.8,65.0,1.0,"bar,point_of_interest,establishment",google
+Beachcomber Bar,"11 Kerrs Bay, Rathmullan And Ballyboe, Rathmullan, Co. Donegal, F92 W6X4, Ireland",55.0943625,-7.5335632,4.6,552.0,2.0,"bar,point_of_interest,establishment",google
+The Red Door Country House,"Carrowmullin, Fahan, Co. Donegal, F93 FV4Y, Ireland",55.0851847,-7.4662841,4.7,528.0,3.0,"restaurant,bar,food,point_of_interest,establishment",google
+Marina’s Café & Wine Bar,"11 R267, Donegal, Ireland",54.6538743,-8.1081789,4.7,199.0,,"cafe,food,point_of_interest,establishment",google
+the 'Weaver's Loft' bistro,"The Diamond, Donegal, F94 AVN2, Ireland",54.6538856,-8.109617799999999,4.7,68.0,,"restaurant,food,point_of_interest,establishment",google
+Blas,"Lough Eske Rd, Mullans, Donegal, Ireland",54.6561697,-8.1140983,4.8,354.0,2.0,"restaurant,food,point_of_interest,establishment",google
+Farren's Bar,"Slievebawn, Malin Head, Co. Donegal, F93 FX56, Ireland",55.3685759,-7.336978500000001,4.8,703.0,1.0,"bar,point_of_interest,establishment",google
+Mulreany's Bar,"Donegal, Ireland",54.6538998,-8.1080632,5.0,1.0,,"bar,point_of_interest,establishment",google
+Biddy's O'Barnes,"Biddys O'Barnes, Barnesmore Gap Barnesmore, F94 HP22, Ireland",54.7095097,-7.970792799999999,4.7,1276.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Singing Pub,"Clontallagh, Downings, Co. Donegal, Ireland",55.2091153,-7.818936299999999,4.6,517.0,2.0,"bar,point_of_interest,establishment",google
+Mo Chlann Coffee & Bar,"Bridge St, Donegal, F94 YC93, Ireland",54.6544308,-8.111045899999999,4.9,53.0,,"cafe,bar,store,food,point_of_interest,establishment",google
+Bridge Bar Restaurant,"Ballyboe, Bridge End, Co. Donegal, F92 E427, Ireland",55.0369873,-7.652931199999999,4.8,241.0,2.0,"restaurant,food,point_of_interest,establishment",google
+Lighthouse Tavern,"Arryheernabin, Co. Donegal, Ireland",55.27012999999999,-7.640668099999999,4.5,305.0,2.0,"bar,cafe,restaurant,food,point_of_interest,establishment",google
+Leo's Tavern,"Meenaleck, Crolly, Co. Donegal, Ireland",55.0277265,-8.271386,4.7,967.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Abbey Bar,"The Diamond, Donegal, F94 AP8W, Ireland",54.6539057,-8.1108,3.6,8.0,,"bar,point_of_interest,establishment",google
+La Bella Donna Restaurant,"2 Bridge St, Donegal, Ireland",54.6546394,-8.1113953,4.5,374.0,2.0,"restaurant,food,point_of_interest,establishment",google
+Sean Óg Bar & Restaurant,"Middletown, Derrybeg, Co. Donegal, F92 AC84, Ireland",55.0714567,-8.2969487,4.6,619.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+McCafferty's Bar & Restaurant,"Lower Main St, Meenmore, Dungloe, Co. Donegal, Ireland",54.9511154,-8.360999,4.6,1067.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Market House Restaurant,"Donegal, Diamond, Co. Donegal, Ireland",54.6537836,-8.1107833,4.5,296.0,2.0,"restaurant,cafe,bar,store,food,point_of_interest,establishment",google
+Smugglers Creek Inn,"Cliff Road, Rossnowlagh, Co. Donegal, Ireland",54.54725269999999,-8.2129175,4.5,1007.0,,"restaurant,bar,lodging,food,point_of_interest,establishment",google
+Annie Lynn's,"Main St, Donegal, Ireland",54.6539791,-8.1077868,4.5,51.0,1.0,"bar,point_of_interest,establishment",google
+THE RAMBLING HOUSE BAR & RESTAURANT,"Main St, Laghy, Laghey, Co. Donegal, F94 Y048, Ireland",54.6174619,-8.0860921,4.8,145.0,,"restaurant,meal_takeaway,bar,food,point_of_interest,establishment",google
+The Bank Bar,"The Diamond, Donegal, F94 AP8W, Ireland",54.6533296,-8.110953499999999,4.6,41.0,,"bar,point_of_interest,establishment",google
+The Gallery Bar,"Solis Castle Lough Eske, Lough Eske, Co. Donegal, Ireland",54.6883436,-8.0660463,4.7,43.0,,"bar,restaurant,food,point_of_interest,establishment",google
+Elliotts Traditional Irish Bar,"Meenagowan, Lettermacaward, Co. Donegal, F94 YKD4, Ireland",54.8500023,-8.3216453,4.9,165.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+Donegal Boardwalk Bar & Lounge,"Aghadachor, Carrickart, Co. Donegal, Ireland",55.1496623,-7.838495600000001,4.5,392.0,,"bar,night_club,lodging,point_of_interest,establishment",google
+Blueberry Tea Room and Restaurant,"Castle St, Donegal, F94 AH75, Ireland",54.65437499999999,-8.1105675,4.8,813.0,2.0,"restaurant,food,point_of_interest,establishment",google
+The Glen Tavern,"Greenans, Glenties, Co. Donegal, Ireland",54.7936716,-8.1910458,4.9,60.0,,"bar,point_of_interest,establishment",google
+Seaview Tavern,"Ballygorman, Co. Donegal, F93 ED30, Ireland",55.3672371,-7.331173400000001,4.6,1133.0,,"supermarket,bar,grocery_or_supermarket,lodging,store,restaurant,food,point_of_interest,establishment",google
+McIntyre's Bar,"Main St, Dunkineely, Co. Donegal, Ireland",54.6318129,-8.3608422,4.8,55.0,1.0,"bar,point_of_interest,establishment",google
+Sister Sara’s Bar and Restaurant,"Port Rd, Letterkenny, Co. Donegal, Ireland",54.9531745,-7.729904599999999,4.4,513.0,2.0,"night_club,bar,restaurant,food,point_of_interest,establishment",google
+Nancy's,"Front Street, Ardara, Co. Donegal, Ireland",54.7625557,-8.4121794,4.6,830.0,2.0,"restaurant,food,point_of_interest,establishment",google
+McCafferty's Bar - Lettermacaward,"Meenagowan, Lettermacaward, Co. Donegal, F94 KW89, Ireland",54.8498148,-8.3156897,4.6,309.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Treehouse Restaurant,"Main St, Muff, Co. Donegal, F93 XV9R, Ireland",55.07373519999999,-7.2658677,4.5,618.0,2.0,"restaurant,food,point_of_interest,establishment",google
+John Joe's Bar,"Main Street, Keenaghan, Kilcar, Co. Donegal, F94 A3NR, Ireland",54.6324918,-8.5922624,4.8,123.0,1.0,"bar,liquor_store,night_club,store,point_of_interest,establishment",google
+The Restaurant at Harvey's Point,"Friary, Lough Eske, Co. Donegal, F94 E771, Ireland",54.69586,-8.053665,4.7,34.0,,"restaurant,bar,food,point_of_interest,establishment",google
+The Father Browne Bar,"Lough Eske Castle Hotel Lough Eske, Donegal, F94 HX59, Ireland",54.6881358,-8.0662063,,,,"restaurant,food,point_of_interest,establishment",google
+O'Donnells Bar,"Meenaneary, Carrick, Co. Donegal, Ireland",54.6946948,-8.6149791,4.9,28.0,1.0,"bar,point_of_interest,establishment",google
+Rosato’s Bar & Restaurant,"7 Malin Rd, Ballynally, Moville, Co. Donegal, Ireland",55.1891429,-7.041048600000001,4.7,975.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Simpsons Bar & Restaurant / Oliver’s restaurant,"Tul Na Rí, Tullanree, Tulnaree, Co. Donegal, Ireland",55.2498321,-7.247755799999999,4.6,675.0,2.0,"restaurant,bar,food,point_of_interest,establishment",google
+Nancy's Barn Ballyliffin,"Main St, Ballyliffin, Clonmany, Co. Donegal, Ireland",55.28078,-7.391788000000001,4.7,1289.0,2.0,"restaurant,cafe,meal_takeaway,food,point_of_interest,establishment",google
+Proper Street Food,"Unit 7, Super value, The Glebe, Glebe, Donegal, Ireland",54.6502516,-8.1112621,4.8,86.0,,"restaurant,food,point_of_interest,establishment",google
+Harvey's Point,"Lough Eske Rd, Friary, Donegal, F94 E771, Ireland",54.69608599999999,-8.053232099999999,4.8,2822.0,,"bar,lodging,restaurant,food,point_of_interest,establishment",google
+Smyths Louth Arms,"Churchill, Co. Louth, Ireland",53.9200033,-6.5475619,4.8,65.0,,"bar,point_of_interest,establishment",google
+The Valley Inn,"Mullary Manor, Priest Town, Mullary, Co. Louth, A92 W744, Ireland",53.7987776,-6.3936329,4.6,1562.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Fitzpatrick's Bar & Restaurant,"Rockmarshall, Jenkinstown, Co. Louth, A91 VE42, Ireland",54.0086269,-6.2937967,4.5,2664.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+McGeough's Bar & Restaurant,"Roden Pl, Townparks, Dundalk, Co. Louth, Ireland",54.00455359999999,-6.399893199999999,4.4,1244.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Greenmount House,"62-65 Scarlet St, Yellowbatter, Drogheda, Co. Louth, Ireland",53.7199451,-6.341633,4.4,580.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+PJ O Hare's Carlingford,"Tholsel St, Liberties Of Carlingford, Carlingford, Co. Louth, A91 TC58, Ireland",54.0403574,-6.1861578,4.5,2034.0,2.0,"night_club,bar,restaurant,food,point_of_interest,establishment",google
+Monasterboice (Donegan's),"Drogheda Rd, Newtown Monasterboice, Drogheda, Co. Louth, Ireland",53.76983260000001,-6.399775,4.5,2150.0,2.0,"restaurant,food,point_of_interest,establishment",google
+Clarkes Bar,"19 Peter St, Moneymore, Drogheda, Co. Louth, Ireland",53.7160356,-6.351266,4.6,628.0,1.0,"bar,point_of_interest,establishment",google
+Social Bar and Restaurant,"Cross Route, Bryanstown, Drogheda, Co. Louth, A92 H4XH, Ireland",53.7087745,-6.335586999999999,4.3,372.0,2.0,"restaurant,food,point_of_interest,establishment",google
+mo chara,"19 Roden Pl, Townparks, Dundalk, Co. Louth, A91 AH7W, Ireland",54.0047545,-6.398123699999999,4.8,472.0,,"bar,restaurant,food,point_of_interest,establishment",google
+The Grey Goose,"89 West St, Moneymore, Drogheda, Co. Louth, A92 XF67, Ireland",53.7152628,-6.3539048,4.3,492.0,2.0,"bar,point_of_interest,establishment",google
+The Railway Tavern,"5 Dublin Rd, Lagavooren, Drogheda, Co. Louth, A92 P2YW, Ireland",53.7132967,-6.3408399,4.6,463.0,1.0,"bar,store,food,point_of_interest,establishment",google
+Barney Mac's,"35 Cord Rd, East Drogheda, Drogheda, Co. Louth, A92 P656, Ireland",53.7169669,-6.3438503,4.8,96.0,,"bar,point_of_interest,establishment",google
+The Rum House,"92 Park St, Townparks, Dundalk, Co. Louth, A91 YH96, Ireland",54.0028686,-6.402431,4.3,913.0,2.0,"bar,point_of_interest,establishment",google
+The Golden Goose,"The Golden Goose Bar and Restaurant, Hunterstown, Co. Louth, A92 YK20, Ireland",53.8277171,-6.5333009,4.4,529.0,2.0,"night_club,bar,restaurant,food,point_of_interest,establishment",google
+Lumpers Bar,"Ballymakellet, Ravensdale, Dundalk, Co. Louth, Ireland",54.0345989,-6.3214263,4.7,366.0,1.0,"bar,point_of_interest,establishment",google
+Windsor Bar and Restaurant,"Dublin St, Townparks, Dundalk, Co. Louth, Ireland",53.9993828,-6.4060318,4.6,1348.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+McKeowns Bar & Lounge,"16 Clanbrassil St, Townparks, Dundalk, Co. Louth, A91 V402, Ireland",54.00551,-6.4023471,4.6,164.0,2.0,"bar,point_of_interest,establishment",google
+Sarsfield's,"125 Cord Rd, East Drogheda, Drogheda, Co. Louth, A92 FX9Y, Ireland",53.7160106,-6.3465096,4.6,368.0,2.0,"bar,point_of_interest,establishment",google
+Black Bull Inn,"Dublin Rd, Wheaton Hall, Drogheda, Co. Louth, Ireland",53.7079397,-6.3277753,4.2,2209.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Glyde Inn,"Main Street, Dillonstown, Annagassan, Co. Louth, Ireland",53.8823368,-6.342681499999999,4.4,1007.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Weavers Bar & Venue,"83 West St, Moneymore, Drogheda, Co. Louth, A92 PXW7, Ireland",53.7154315,-6.3547236,4.4,942.0,2.0,"bar,point_of_interest,establishment",google
+The Hole In The Wall,"29 Peter St, Moneymore, Drogheda, Co. Louth, A92 P381, Ireland",53.7151372,-6.350352500000001,4.7,108.0,,"bar,point_of_interest,establishment",google
+The Neptune,"Main St, Haggardstown, Blackrock, Co. Louth, Ireland",53.9638401,-6.3657125,4.7,582.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Donegan's of Collon,"Ardee St, Collon, Co. Louth, Ireland",53.77845,-6.4862661,4.6,148.0,1.0,"bar,point_of_interest,establishment",google
+Blue Anchor,"Blue Anchor, Bellurgan, Bellurgan Point, Co. Louth, A91 PP70, Ireland",54.011678,-6.3462996,4.6,478.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Ferguson's Bar Bistro,"Gyles Quay, Riverstown, Dundalk, Co. Louth, Ireland",53.9880156,-6.2428398,4.6,118.0,,"restaurant,food,point_of_interest,establishment",google
+Duende Gastro Bar,"Unit 19, Southgate Shopping Centre, Colp Cross, Drogheda, Co. Louth, A92 RC44, Ireland",53.7016424,-6.309666,4.4,742.0,2.0,"restaurant,food,point_of_interest,establishment",google
+The Spirit Store,"George's Quay, Townparks, Dundalk, Co. Louth, Ireland",54.009002,-6.3900352,4.7,937.0,,"bar,point_of_interest,establishment",google
+The Jockeys,"48 Anne St, Townparks, Dundalk, Co. Louth, A91 PT63, Ireland",54.0005183,-6.4074408,4.6,716.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Eamo's Bar,"Richard Taaffes Holding, Louth, Ireland",53.9509475,-6.540769,4.7,41.0,,"bar,point_of_interest,establishment",google
+The Malt House,"21 Dublin Rd, Marshes Upper, Dundalk, Co. Louth, A91 KN2Y, Ireland",53.9907761,-6.4002433,4.2,698.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Lisdoo Bar & Restaurant,"Newry Rd, Lisdoo, Dundalk, Co. Louth, Ireland",54.014461,-6.401002999999999,4.4,1486.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+Kennedy's Bar,"Carrickmacross Rd, Townparks, Dundalk, Co. Louth, A91 WY10, Ireland",53.9998875,-6.412173399999999,4.6,530.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+McHugh's,"1-3 Cord Rd, East Drogheda, Drogheda, Co. Louth, A92 E2NK, Ireland",53.71604850000001,-6.346798499999999,4.5,431.0,1.0,"bar,point_of_interest,establishment",google
+Landy's Irish Harp Bar,"19 Irish St, Townparks, Ardee, Co. Louth, A92 WN84, Ireland",53.85967059999999,-6.541297399999999,4.5,46.0,1.0,"bar,point_of_interest,establishment",google
+Clubhouse Restaurant & Bar🌹,"Golf Club, Baltray, Drogheda, Co. Louth, A92 HK03, Ireland",53.7381091,-6.2635077,4.7,6.0,,"restaurant,food,point_of_interest,establishment",google
+The Spotted Dog,"Unit 1, Adelphi Court, The Long Walk, Demesne, Dundalk, Co. Louth, A91 D452, Ireland",54.0047617,-6.403931,4.6,426.0,2.0,"restaurant,food,point_of_interest,establishment",google
+The Tipsy Cow,"30 Church St, Townparks, Dundalk, Co. Louth, A91 K8HY, Ireland",54.0086799,-6.402697,4.6,97.0,,"bar,restaurant,food,point_of_interest,establishment",google
+The Mariner,"6 N Quay, Moneymore, Drogheda, Co. Louth, A92 VF1W, Ireland",53.71393699999999,-6.3489346,4.5,524.0,1.0,"bar,point_of_interest,establishment",google
+Castle Bar,"11 Seatown, Townparks, Dundalk, Co. Louth, A91 YN77, Ireland",54.00580739999999,-6.396539199999999,4.4,148.0,2.0,"bar,point_of_interest,establishment",google
+The Bartender,"12 Park St, Townparks, Dundalk, Co. Louth, A91 V120, Ireland",54.00317700000001,-6.402492,4.6,573.0,2.0,"bar,point_of_interest,establishment",google
+Punters Bar,"The Barbers, 95 Park St, Townparks, Dundalk, Co. Louth, A91 A294, Ireland",54.0030764,-6.4022412,4.5,120.0,2.0,"bar,point_of_interest,establishment",google
+The Pheasant Bar & Grill,"86 Duleek St, Lagavooren, Drogheda, Co. Louth, A92 X596, Ireland",53.7098311,-6.349517899999999,4.4,878.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Stone House,"Main St, Haggardstown, Co. Louth, Ireland",53.9609519,-6.3672765,4.5,135.0,,"bar,point_of_interest,establishment",google
+Sarks' Bar,"Richard Taaffes Holding, Louth, Ireland",53.950819,-6.5409022,4.4,24.0,,"bar,point_of_interest,establishment",google
+The Wee House,"20 Anne St, Townparks, Dundalk, Co. Louth, Ireland",54.0009532,-6.406877499999999,4.7,257.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Windmill House,"42 Windmill Rd, Moneymore, Drogheda, Co. Louth, A92 Y5TK, Ireland",53.723271,-6.356319099999999,4.5,139.0,2.0,"bar,point_of_interest,establishment",google
+Gleesons,"64 West St, Moneymore, Drogheda, Co. Louth, Ireland",53.7160024,-6.3564589,4.5,495.0,2.0,"bar,point_of_interest,establishment",google
+Cagney's Bar,"3 Dyer St, Moneymore, Drogheda, Co. Louth, A92 X024, Ireland",53.7136459,-6.3518427,4.2,422.0,2.0,"bar,point_of_interest,establishment",google
+Martins of Riverstown,"Dundalk Rd, Riverstown, Dundalk, Co. Louth, Ireland",53.9943475,-6.219046199999999,4.4,90.0,1.0,"bar,restaurant,food,point_of_interest,establishment",google
+Bayview Tavern,"19 Main St, Haggardstown, Blackrock, Co. Louth, A91 KP5H, Ireland",53.9610316,-6.3672343,4.7,97.0,1.0,"bar,point_of_interest,establishment",google
+"Mother’s, Drogheda","65 North Rd, Moneymore, Drogheda, Co. Louth, A92 PPC9, Ireland",53.7199178,-6.35668,4.3,158.0,2.0,"bar,point_of_interest,establishment",google
+Toale's,"7 Crowe St, Townparks, Dundalk, Co. Louth, A91 R129, Ireland",54.0041467,-6.4011057,4.5,284.0,2.0,"bar,point_of_interest,establishment",google
+"Peggy Moores Pub, Bar Food & Hostel","Sunday's Gate, Moneymore, Drogheda, Co. Louth, Ireland",53.718554,-6.3499047,4.5,506.0,,"lodging,bar,restaurant,food,point_of_interest,establishment",google
+The Market Bar,"17 Magdalene St, Moneymore, Drogheda, Co. Louth, Ireland",53.7173477,-6.351538199999999,4.6,216.0,1.0,"bar,point_of_interest,establishment",google
+Lennon's Gastro Pub,"22 Castletown Rd, Castletown, Dundalk, Co. Louth, A91 PPTO, Ireland",54.0152678,-6.421601,4.5,439.0,2.0,"bar,restaurant,food,point_of_interest,establishment",google
+The Thatch Bar & Kitchen,"Donore Rd, Rathmullan, Drogheda, Co. Louth, Ireland",53.7049405,-6.3742473,4.3,565.0,2.0,"restaurant,bar,food,point_of_interest,establishment",google
+Carlingford Arms Pub & Restaurant,"Newry St, Liberties Of Carlingford, Carlingford, Co. Louth, Ireland",54.0404328,-6.186703899999999,4.4,1303.0,,"lodging,bar,restaurant,food,point_of_interest,establishment",google
+Dorians Bar,"Dorian’s bar, Mullincross, Dunleer, Co. Louth, A92 XD29, Ireland",53.8580116,-6.4012658,4.7,69.0,1.0,"bar,point_of_interest,establishment",google
