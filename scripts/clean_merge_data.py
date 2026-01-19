@@ -1,46 +1,176 @@
 import pandas as pd
-import os
+import numpy as np
+from rapidfuzz import fuzz
+from geopy.distance import geodesic
 
-# Paths to your saved CSVs
-google_path = "data/raw/google_places_ireland.csv"
-osm_path = "data/raw/osm_food_places_counties_bbox.csv"
-
+# ---------------------------------------------------
 # Load datasets
-df_google = pd.read_csv(google_path)
-df_osm = pd.read_csv(osm_path)
+# ---------------------------------------------------
 
-# Standardize columns
-# Make sure both datasets have same column names for merging
-df_google.rename(columns={
-    "types": "amenity_types",
-    "source": "source"
-}, inplace=True)
+google = pd.read_csv("data/raw/google_places_ireland.csv")
+osm = pd.read_csv("data/raw/osm_food_places.csv")
 
-df_osm.rename(columns={
-    "amenity": "amenity_types",
-    "source": "source"
-}, inplace=True)
+print("Google rows:", len(google))
+print("OSM rows:", len(osm))
 
-# Some OSM entries might have missing names, drop them
-df_google = df_google.dropna(subset=["name", "lat", "lon"])
-df_osm = df_osm.dropna(subset=["name", "lat", "lon"])
 
-# Add a column to identify source if missing
-if "source" not in df_google.columns:
-    df_google["source"] = "google"
-if "source" not in df_osm.columns:
-    df_osm["source"] = "openstreetmap"
+# ---------------------------------------------------
+# Basic cleaning
+# ---------------------------------------------------
 
-# Merge datasets
-df_combined = pd.concat([df_google, df_osm], ignore_index=True)
+def clean_name(name):
+    if pd.isna(name):
+        return ""
+    return (
+        name.lower()
+        .replace("&", "and")
+        .replace("'", "")
+        .replace(".", "")
+        .strip()
+    )
 
-# Deduplicate by name + coordinates
-df_combined.drop_duplicates(subset=["name", "lat", "lon"], inplace=True)
+google["clean_name"] = google["name"].apply(clean_name)
+osm["clean_name"] = osm["name"].apply(clean_name)
 
-# Optional: sort by county then name
-df_combined.sort_values(by=["county", "name"], inplace=True)
+google = google.dropna(subset=["lat", "lon"])
+osm = osm.dropna(subset=["lat", "lon"])
 
-# Save merged dataset
-df_combined.to_csv("data/processed/merged_food_places_counties.csv", index=False)
 
-print(f"\n✅ Saved {len(df_combined)} merged food & drink places")
+# ---------------------------------------------------
+# Haversine distance function
+# ---------------------------------------------------
+
+def distance_meters(lat1, lon1, lat2, lon2):
+    return geodesic((lat1, lon1), (lat2, lon2)).meters
+
+
+# ---------------------------------------------------
+# Matching logic
+# ---------------------------------------------------
+
+MATCH_DISTANCE = 60      # meters
+NAME_SIMILARITY = 80     # %
+
+merged_rows = []
+matched_osm = set()
+
+print("Matching venues...")
+
+for _, g in google.iterrows():
+
+    best_match = None
+    best_score = 0
+
+    for idx, o in osm.iterrows():
+
+        if idx in matched_osm:
+            continue
+
+        dist = distance_meters(
+            g["lat"], g["lon"],
+            o["lat"], o["lon"]
+        )
+
+        if dist > MATCH_DISTANCE:
+            continue
+
+        name_score = fuzz.token_sort_ratio(
+            g["clean_name"], o["clean_name"]
+        )
+
+        if name_score > best_score:
+            best_score = name_score
+            best_match = (idx, o, dist, name_score)
+
+    if best_match and best_score >= NAME_SIMILARITY:
+        idx, o, dist, score = best_match
+        matched_osm.add(idx)
+
+        merged_rows.append({
+            "name": g["name"],
+            "latitude": g["lat"],
+            "longitude": g["lon"],
+            "city": o.get("city", None),
+
+            "rating": g.get("rating"),
+            "reviews": g.get("user_ratings_total"),
+            "price_level": g.get("price_level"),
+
+            "amenity": o.get("amenity"),
+            "cuisine": o.get("cuisine"),
+            "opening_hours": o.get("opening_hours"),
+
+            "google_source": True,
+            "osm_source": True,
+
+            "match_distance_m": round(dist, 2),
+            "name_similarity": score
+        })
+
+    else:
+        merged_rows.append({
+            "name": g["name"],
+            "latitude": g["lat"],
+            "longitude": g["lon"],
+            "city": None,
+
+            "rating": g.get("rating"),
+            "reviews": g.get("user_ratings_total"),
+            "price_level": g.get("price_level"),
+
+            "amenity": None,
+            "cuisine": None,
+            "opening_hours": None,
+
+            "google_source": True,
+            "osm_source": False,
+
+            "match_distance_m": None,
+            "name_similarity": None
+        })
+
+
+# ---------------------------------------------------
+# Add unmatched OSM venues
+# ---------------------------------------------------
+
+for idx, o in osm.iterrows():
+
+    if idx in matched_osm:
+        continue
+
+    merged_rows.append({
+        "name": o.get("name"),
+        "latitude": o.get("lat"),
+        "longitude": o.get("lon"),
+        "city": o.get("city"),
+
+        "rating": None,
+        "reviews": None,
+        "price_level": None,
+
+        "amenity": o.get("amenity"),
+        "cuisine": o.get("cuisine"),
+        "opening_hours": o.get("opening_hours"),
+
+        "google_source": False,
+        "osm_source": True,
+
+        "match_distance_m": None,
+        "name_similarity": None
+    })
+
+
+# ---------------------------------------------------
+# Save master dataset
+# ---------------------------------------------------
+
+final_df = pd.DataFrame(merged_rows)
+
+final_df.to_csv(
+    "data/processed/irish_food_master_dataset.csv",
+    index=False
+)
+
+print("\n✅ Master dataset created")
+print("Total venues:", len(final_df))
